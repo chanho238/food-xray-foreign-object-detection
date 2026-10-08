@@ -1,0 +1,54 @@
+{
+ "device_gpu": "NVIDIA GeForce RTX 5070",
+ "device_cpu": "cpu",
+ "seed": 17,
+ "profiles": {
+  "dfl_src12": {
+   "images": 100,
+   "cpu_seconds_per_image": 0.3663345169997774,
+   "detection_count_mismatch_images": 0,
+   "max_center_shift_px": 6.992790912744971e-05,
+   "p99_center_shift_px": 6.992790912744971e-05,
+   "max_score_diff": 2.4437904357910156e-06,
+   "p99_score_diff": 2.1487474441528336e-06,
+   "max_trust_diff": 1.1920928955078125e-06,
+   "outcome_flips_3px": 0,
+   "decision_flips": 0,
+   "decision_counts_gpu": {
+    "ACCEPT": 100,
+    "REVIEW": 0,
+    "FULL_REINSPECTION": 0
+   },
+   "decision_counts_cpu": {
+    "ACCEPT": 100,
+    "REVIEW": 0,
+    "FULL_REINSPECTION": 0
+   },
+   "flipped": []
+  },
+  "dfl_src3_2": {
+   "images": 224,
+   "cpu_seconds_per_image": 0.12226799687466285,
+   "detection_count_mismatch_images": 0,
+   "max_center_shift_px": 4.3112414926160376e-05,
+   "p99_center_shift_px": 4.007743603752648e-05,
+   "max_score_diff": 3.0994415283203125e-06,
+   "p99_score_diff": 2.5677680969238306e-06,
+   "max_trust_diff": 1.2119611103589278e-06,
+   "outcome_flips_3px": 0,
+   "decision_flips": 0,
+   "decision_counts_gpu": {
+    "ACCEPT": 222,
+    "REVIEW": 2,
+    "FULL_REINSPECTION": 0
+   },
+   "decision_counts_cpu": {
+    "ACCEPT": 222,
+    "REVIEW": 2,
+    "FULL_REINSPECTION": 0
+   },
+   "flipped": []
+  }
+ },
+ "interpretation": "Bit-identical boxes are not expected across devices. Reported here: magnitude of continuous differences and the number of discrete outcome / decision changes on the development held folds (seed 17)."
+}

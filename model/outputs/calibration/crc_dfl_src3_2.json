@@ -1,0 +1,362 @@
+{
+ "version": "XGD-1.1.0-dfl_src3_2",
+ "created": "2026-10-06T01:05:36.316910+09:00",
+ "profile": "dfl_src3_2",
+ "scale_range": {
+  "min_ratio": 1.6666666666666667,
+  "max_ratio": 2.891566265060241,
+  "n_training_images": 132
+ },
+ "calibration_policy": "labeled device images not used to train the profile; trust at the X8 scale; alpha 0.05",
+ "risk_definitions": {
+  "crc": "expected joint risk P(ACCEPT and failure); denominator = all images; valid under exchangeability",
+  "ltt": "P(failure | ACCEPT) <= alpha with probability >= 1 - delta; valid only if calibration and operation images are exchangeable",
+  "operating_grade": "empirical reporting grade (fixed 2026-10-04 rule); not a probability guarantee"
+ },
+ "devices": {
+  "1호기": {
+   "N": 124,
+   "level": "STABLE",
+   "grade": "QUALIFIED",
+   "qualification": "QUALIFIED within envelope (device-conditional)",
+   "worst_seed_3px": 0.9973118279569892,
+   "FP_per_image": 0.008064516129032258,
+   "seeds": {
+    "17": {
+     "N": 124,
+     "lambda": 0.5083582599957784,
+     "bound": 0.016,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.007891894099784328,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9655172413793104,
+        "mean_realized_risk": 0.007891894099784328,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.975609756097561,
+        "mean_realized_risk": 0.008183105651104673,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.8958333333333334,
+        "mean_realized_risk": 0.008935269727246798,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       }
+      },
+      "distinct_halves": 35
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.508)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.508)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "c84460ee07456624893e617e1fc5ee0c4d7f63de86e48cd04e884f078a57c427",
+     "compatibility": "52ddb3ced74a82f1",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "29": {
+     "N": 124,
+     "lambda": 0.597292939821879,
+     "bound": 0.016,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.007891894099784328,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9871794871794872,
+        "mean_realized_risk": 0.007891894099784328,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9901960784313726,
+        "mean_realized_risk": 0.008183105651104673,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.8958333333333334,
+        "mean_realized_risk": 0.008859816421490552,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       }
+      },
+      "distinct_halves": 35
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.597)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.597)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "95bb5fc615b85b245b56d0ca0e75ef139001c168cab7b9795e942eab7491469f",
+     "compatibility": "cd0ba7d8c8d1c8dc",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "43": {
+     "N": 124,
+     "lambda": 0.5262459715207418,
+     "bound": 0.016,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.007891894099784328,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9827586206896551,
+        "mean_realized_risk": 0.007891894099784328,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9878048780487805,
+        "mean_realized_risk": 0.008183105651104673,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.8873239436619719,
+        "mean_realized_risk": 0.00906396223377744,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       }
+      },
+      "distinct_halves": 35
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.526)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.526)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "e4dbf19824460cf0ca5eaba1519cc03e56555cadbf5c2faad7da479d64a1aac6",
+     "compatibility": "82dca8bdb39a1815",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    }
+   }
+  },
+  "2호기": {
+   "N": 100,
+   "level": "STABLE",
+   "grade": "QUALIFIED",
+   "qualification": "QUALIFIED within envelope (device-conditional)",
+   "worst_seed_3px": 0.9966555183946488,
+   "FP_per_image": 0.016666666666666666,
+   "seeds": {
+    "17": {
+     "N": 100,
+     "lambda": 0.5961888432502747,
+     "bound": 0.019801980198019802,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.00781907894736842,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9827586206896551,
+        "mean_realized_risk": 0.00781907894736842,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9827586206896551,
+        "mean_realized_risk": 0.008405203349282296,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": 0.008445945945945945,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.596)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.596)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "c84460ee07456624893e617e1fc5ee0c4d7f63de86e48cd04e884f078a57c427",
+     "compatibility": "52ddb3ced74a82f1",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "29": {
+     "N": 100,
+     "lambda": 0.5508423546950022,
+     "bound": 0.0297029702970297,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.01563815789473684,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9605263157894737,
+        "mean_realized_risk": 0.01563815789473684,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9868421052631579,
+        "mean_realized_risk": 0.01681040669856459,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": 0.01689189189189189,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.551)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.551)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "95bb5fc615b85b245b56d0ca0e75ef139001c168cab7b9795e942eab7491469f",
+     "compatibility": "cd0ba7d8c8d1c8dc",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "43": {
+     "N": 100,
+     "lambda": 0.6273256540298462,
+     "bound": 0.0297029702970297,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.01563815789473684,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9868421052631579,
+        "mean_realized_risk": 0.01563815789473684,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9868421052631579,
+        "mean_realized_risk": 0.01681040669856459,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": 0.04166666666666666,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.627)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.627)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "e4dbf19824460cf0ca5eaba1519cc03e56555cadbf5c2faad7da479d64a1aac6",
+     "compatibility": "82dca8bdb39a1815",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    }
+   }
+  }
+ }
+}

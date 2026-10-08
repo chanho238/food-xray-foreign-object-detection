@@ -1,0 +1,27 @@
+{
+ "time": "2026-10-06T11:46:12.130059+09:00",
+ "amendment": "RESUME_AMENDMENT_03 (packaging only; after all decision, validation, calibration, reproduction and evaluation-79 steps had completed)",
+ "stopped_at": "2026-10-06T11:43:43+09:00 report.main() -> submission_manifest(): LookupError: unknown encoding: utf8-sig",
+ "completed_before_stop": [
+  "DFL_DISTRIBUTION_DIAGNOSTIC.json (corrected probe)",
+  "deployment/CONFIG.json",
+  "deployment/CALIBRATION.json",
+  "post_selection_tests 84 passed",
+  "COMPLETED_PIPELINE_CONTRACT.json PASS",
+  "RESOLUTION_COMPATIBILITY.json",
+  "reproduction/FRESH_REPRODUCTION.json PASS (fresh venv tests 84 passed)",
+  "deployment/TEST_PREDICTIONS.json + CSV + YOLO TXT",
+  "FINAL_FAILURE_ROWS.json",
+  "RISK_COVERAGE_DIAGNOSTIC.json + risk_coverage.png",
+  "docs written by report.main (FOLLOWUP_EXPERIMENTS, RISK_COVERAGE_TRADEOFF, FINAL_SELECTION, RESOLUTION_COMPATIBILITY, CHANGELOG_XGD-1.2; FOLLOWUP_FINAL_UPDATE blocks appended to 6 docs; README header)"
+ ],
+ "fix": "experiments/followup/allowlist_final.py reproduces the registered include patterns/exclusions of report.submission_manifest with the valid codec name utf-8-sig and adds the evidence files cited by the regenerated documents; it writes SUBMISSION_ALLOWLIST.json and PACKAGE_READINESS.json (the two outputs report.main did not reach). FOLLOWUP_COMPLETED.json is written as complete.main() would.",
+ "hashes": {
+  "experiments/followup/report.py": "8980aaf3f532166db82eecd144f8bb209042a70dcf5762fefbce5d72c00b8dd0",
+  "experiments/followup/allowlist_final.py": "d4c9a15cbf5bc8c260e67c3f6ea497c39f4f48ca1d8930bf855d754bfd1ed354",
+  "outputs/followup/deployment/CONFIG.json": "c210628a0a5a2098fd0486575e33ec65e631790191335facc217995ebce7fa73",
+  "outputs/followup/deployment/CALIBRATION.json": "454d8b7b811feb805a31e9e3be99c6441ff9661db142d69c8114a35f8616525e",
+  "outputs/followup/deployment/TEST_PREDICTIONS.json": "9954486e5c989a8f09d113f28cd027b773b12e9a2f6b8207c99559111b7389fc"
+ },
+ "evaluation79_GT_reads": 0
+}

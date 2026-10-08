@@ -1,0 +1,498 @@
+{
+ "prereg": "docs/PREREG_E7_EVAL79_REASONS.md (2026-10-06 01:12 KST)",
+ "evaluation79_label_reads": 0,
+ "changes_to_model_or_rules": "none",
+ "quality_reference_version": "XGD-1.1.0-qref1",
+ "E7a_stop_conditions": {
+  "1호기|FULL_REINSPECTION": {
+   "quality_FULL": 22,
+   "quality_FULL + trust_below_lambda": 8
+  },
+  "1호기|REVIEW": {
+   "quality_REVIEW": 2
+  },
+  "2호기|ACCEPT": {
+   "(none)": 39
+  },
+  "2호기|REVIEW": {
+   "trust_below_lambda": 5,
+   "quality_REVIEW + trust_below_lambda": 1
+  },
+  "3호기|FULL_REINSPECTION": {
+   "quality_FULL": 1,
+   "quality_FULL + trust_below_lambda": 1
+  }
+ },
+ "E7a_quality_is_the_only_stop_condition": {
+  "3호기|FULL_REINSPECTION": 1,
+  "1호기|FULL_REINSPECTION": 22,
+  "1호기|REVIEW": 2
+ },
+ "E7a_resolution_by_device": {
+  "development|1호기": {
+   "352x332": 124
+  },
+  "development|2호기": {
+   "316x332": 132
+  },
+  "development|3호기": {
+   "576x444": 100
+  },
+  "evaluation79|1호기": {
+   "316x332": 32
+  },
+  "evaluation79|2호기": {
+   "316x332": 45
+  },
+  "evaluation79|3호기": {
+   "576x444": 2
+  }
+ },
+ "E7a_largest_abs_z_signal": {
+  "3호기|Q2": 2,
+  "2호기|Q4": 40,
+  "2호기|Q2": 5,
+  "1호기|Q4": 32
+ },
+ "E7b_counterfactual_dev_1호기": {
+  "images": 124,
+  "original_arm_pixel_equal_to_stored_preprocessed": 124,
+  "arms": {
+   "original": {
+    "deployment_reference": {
+     "NORMAL": 123,
+     "REVIEW": 1,
+     "FULL_REINSPECTION": 0
+    },
+    "loso_reference": {
+     "NORMAL": 119,
+     "REVIEW": 5,
+     "FULL_REINSPECTION": 0
+    },
+    "full_rate_deployment": 0.0,
+    "full_rate_loso": 0.0,
+    "verdict_prereg": "CONTROL",
+    "Q2": {
+     "n": 124,
+     "p05": -4.421200180053711,
+     "median": -4.272474527359009,
+     "p95": -4.160739827156067
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.17663000615861443,
+     "median": 0.20065456449098343,
+     "p95": 0.21235736265713395
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -1.7790099772424908,
+     "median": -0.040532842463169245,
+     "p95": 1.265551332961373
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": -1.3443548888189119,
+     "median": 0.3297168684478978,
+     "p95": 1.145187588862785
+    }
+   },
+   "resample_area": {
+    "deployment_reference": {
+     "NORMAL": 0,
+     "REVIEW": 118,
+     "FULL_REINSPECTION": 6
+    },
+    "loso_reference": {
+     "NORMAL": 0,
+     "REVIEW": 120,
+     "FULL_REINSPECTION": 4
+    },
+    "full_rate_deployment": 0.04838709677419355,
+    "full_rate_loso": 0.03225806451612903,
+    "verdict_prereg": "NOT_SUFFICIENT_ALONE",
+    "Q2": {
+     "n": 124,
+     "p05": -4.620191597938538,
+     "median": -4.4726011753082275,
+     "p95": -4.357167172431946
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.245396526761486,
+     "median": 0.2691707281738208,
+     "p95": 0.2805529093582058
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -4.105051408173196,
+     "median": -2.379844153027289,
+     "p95": -1.0305182570541682
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": 3.447412285176073,
+     "median": 5.104038749869041,
+     "p95": 5.897168338070451
+    }
+   },
+   "resample_linear": {
+    "deployment_reference": {
+     "NORMAL": 3,
+     "REVIEW": 120,
+     "FULL_REINSPECTION": 1
+    },
+    "loso_reference": {
+     "NORMAL": 3,
+     "REVIEW": 119,
+     "FULL_REINSPECTION": 2
+    },
+    "full_rate_deployment": 0.008064516129032258,
+    "full_rate_loso": 0.016129032258064516,
+    "verdict_prereg": "NOT_SUFFICIENT_ALONE",
+    "Q2": {
+     "n": 124,
+     "p05": -4.586432266235351,
+     "median": -4.442418575286865,
+     "p95": -4.322718930244446
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.23467630527109942,
+     "median": 0.25896379272975506,
+     "p95": 0.27048336462391565
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -3.7104333635518314,
+     "median": -2.027035077695543,
+     "p95": -0.6278474313342524
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": 2.7004091652676783,
+     "median": 4.392802267651009,
+     "p95": 5.195505472306223
+    }
+   },
+   "crop_center": {
+    "deployment_reference": {
+     "NORMAL": 123,
+     "REVIEW": 1,
+     "FULL_REINSPECTION": 0
+    },
+    "loso_reference": {
+     "NORMAL": 119,
+     "REVIEW": 5,
+     "FULL_REINSPECTION": 0
+    },
+    "full_rate_deployment": 0.0,
+    "full_rate_loso": 0.0,
+    "verdict_prereg": "NOT_SUFFICIENT_ALONE",
+    "Q2": {
+     "n": 124,
+     "p05": -4.4131224155426025,
+     "median": -4.260606527328491,
+     "p95": -4.138446974754333
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.1765660443220446,
+     "median": 0.20041461574664882,
+     "p95": 0.21379839781904664
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -1.684587739731651,
+     "median": 0.09819404368449569,
+     "p95": 1.5261359292783219
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": -1.3488118575033345,
+     "median": 0.3129968351167961,
+     "p95": 1.2456013501653642
+    }
+   },
+   "crop_left": {
+    "deployment_reference": {
+     "NORMAL": 114,
+     "REVIEW": 10,
+     "FULL_REINSPECTION": 0
+    },
+    "loso_reference": {
+     "NORMAL": 114,
+     "REVIEW": 7,
+     "FULL_REINSPECTION": 3
+    },
+    "full_rate_deployment": 0.0,
+    "full_rate_loso": 0.024193548387096774,
+    "verdict_prereg": "NOT_SUFFICIENT_ALONE",
+    "Q2": {
+     "n": 124,
+     "p05": -4.460747742652893,
+     "median": -4.292003870010376,
+     "p95": -4.171187257766723
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.15008705026521715,
+     "median": 0.18703140933628953,
+     "p95": 0.20514415658371593
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -2.241287547179026,
+     "median": -0.2688143463027677,
+     "p95": 1.1434297022625732
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": -3.1939128370142233,
+     "median": -0.6195675668297078,
+     "p95": 0.6425592200163548
+    }
+   },
+   "crop_right": {
+    "deployment_reference": {
+     "NORMAL": 123,
+     "REVIEW": 1,
+     "FULL_REINSPECTION": 0
+    },
+    "loso_reference": {
+     "NORMAL": 119,
+     "REVIEW": 5,
+     "FULL_REINSPECTION": 0
+    },
+    "full_rate_deployment": 0.0,
+    "full_rate_loso": 0.0,
+    "verdict_prereg": "NOT_SUFFICIENT_ALONE",
+    "Q2": {
+     "n": 124,
+     "p05": -4.421200180053711,
+     "median": -4.271479368209839,
+     "p95": -4.15934956073761
+    },
+    "Q4": {
+     "n": 124,
+     "p05": 0.17663000615861443,
+     "median": 0.20065456449098343,
+     "p95": 0.21235736265713395
+    },
+    "z_Q2_deployment": {
+     "n": 124,
+     "p05": -1.7790099772424908,
+     "median": -0.028900273400925817,
+     "p95": 1.2818023719445435
+    },
+    "z_Q4_deployment": {
+     "n": 124,
+     "p05": -1.3443548888189119,
+     "median": 0.3297168684478978,
+     "p95": 1.145187588862785
+    }
+   }
+  }
+ },
+ "E7c_signal_distributions": {
+  "dev_1호기": {
+   "Q2": {
+    "n": 124,
+    "p05": -4.421200180053711,
+    "median": -4.272474527359009,
+    "p95": -4.160739827156067
+   },
+   "Q4": {
+    "n": 124,
+    "p05": 0.17663000615861443,
+    "median": 0.20065456449098343,
+    "p95": 0.21235736265713395
+   }
+  },
+  "dev_2호기": {
+   "Q2": {
+    "n": 132,
+    "p05": -4.4515543460845945,
+    "median": -4.330472230911255,
+    "p95": -4.163130068778992
+   },
+   "Q4": {
+    "n": 132,
+    "p05": 0.03205784888287666,
+    "median": 0.15518862053934346,
+    "p95": 0.17484251257391306
+   }
+  },
+  "eval_1호기": {
+   "Q2": {
+    "n": 32,
+    "p05": -4.601552748680115,
+    "median": -4.407648801803589,
+    "p95": -4.25811767578125
+   },
+   "Q4": {
+    "n": 32,
+    "p05": 0.044318300002635945,
+    "median": 0.08594959847557306,
+    "p95": 0.11180636664981873
+   }
+  },
+  "eval_2호기": {
+   "Q2": {
+    "n": 45,
+    "p05": -4.518423271179199,
+    "median": -4.33473014831543,
+    "p95": -4.1798632621765135
+   },
+   "Q4": {
+    "n": 45,
+    "p05": 0.029606141216196806,
+    "median": 0.058998651609071986,
+    "p95": 0.0953737783005749
+   }
+  }
+ },
+ "E7c_cross_reference_states": {
+  "dev_2호기_under_1호기_reference": {
+   "NORMAL": 81,
+   "REVIEW": 19,
+   "FULL_REINSPECTION": 32
+  },
+  "dev_1호기_under_2호기_reference": {
+   "NORMAL": 123,
+   "REVIEW": 1,
+   "FULL_REINSPECTION": 0
+  },
+  "eval_1호기_under_1호기_reference(analyzer)": {
+   "NORMAL": 0,
+   "REVIEW": 2,
+   "FULL_REINSPECTION": 30
+  },
+  "eval_1호기_under_2호기_reference": {
+   "NORMAL": 29,
+   "REVIEW": 3,
+   "FULL_REINSPECTION": 0
+  },
+  "eval_2호기_under_2호기_reference(analyzer)": {
+   "NORMAL": 44,
+   "REVIEW": 1,
+   "FULL_REINSPECTION": 0
+  }
+ },
+ "E7c_session_medians_added_after_first_readout": {
+  "dev_1호기": {
+   "20200622": {
+    "n": 6,
+    "Q2_median": -4.397008180618286,
+    "Q4_median": 0.16948138909197433
+   },
+   "20200623": {
+    "n": 36,
+    "Q2_median": -4.239323139190674,
+    "Q4_median": 0.20174758193537373
+   },
+   "20200624": {
+    "n": 36,
+    "Q2_median": -4.277678966522217,
+    "Q4_median": 0.20110269333275915
+   },
+   "20200625": {
+    "n": 12,
+    "Q2_median": -4.304700136184692,
+    "Q4_median": 0.20066279002319035
+   },
+   "20200629": {
+    "n": 4,
+    "Q2_median": -4.17395806312561,
+    "Q4_median": 0.197125388174029
+   },
+   "20200714": {
+    "n": 25,
+    "Q2_median": -4.277829647064209,
+    "Q4_median": 0.20378918211504393
+   },
+   "20200715": {
+    "n": 5,
+    "Q2_median": -4.212550640106201,
+    "Q4_median": 0.19755062198059126
+   }
+  },
+  "dev_2호기": {
+   "20200622": {
+    "n": 6,
+    "Q2_median": -4.357295274734497,
+    "Q4_median": 0.14528605886082968
+   },
+   "20200623": {
+    "n": 36,
+    "Q2_median": -4.342881917953491,
+    "Q4_median": 0.16227868605883788
+   },
+   "20200624": {
+    "n": 34,
+    "Q2_median": -4.3807456493377686,
+    "Q4_median": 0.1585004590815527
+   },
+   "20200625": {
+    "n": 6,
+    "Q2_median": -4.31337833404541,
+    "Q4_median": 0.15414407224391508
+   },
+   "20200629": {
+    "n": 18,
+    "Q2_median": -4.27154016494751,
+    "Q4_median": 0.15772531624359037
+   },
+   "20200831": {
+    "n": 4,
+    "Q2_median": -4.15423846244812,
+    "Q4_median": 0.08556208964261844
+   },
+   "20200901": {
+    "n": 28,
+    "Q2_median": -4.228337287902832,
+    "Q4_median": 0.07391333326196681
+   }
+  },
+  "eval_1호기": {
+   "20200905": {
+    "n": 15,
+    "Q2_median": -4.3724493980407715,
+    "Q4_median": 0.09259720803685688
+   },
+   "20200906": {
+    "n": 6,
+    "Q2_median": -4.395424127578735,
+    "Q4_median": 0.07980818909514048
+   },
+   "20200907": {
+    "n": 11,
+    "Q2_median": -4.4691057205200195,
+    "Q4_median": 0.05972196759533541
+   }
+  },
+  "eval_2호기": {
+   "20200904": {
+    "n": 3,
+    "Q2_median": -4.200690269470215,
+    "Q4_median": 0.06223424302173295
+   },
+   "20200905": {
+    "n": 36,
+    "Q2_median": -4.332162857055664,
+    "Q4_median": 0.05670525631072075
+   },
+   "20200906": {
+    "n": 6,
+    "Q2_median": -4.386909246444702,
+    "Q4_median": 0.05800718636903586
+   }
+  }
+ },
+ "calibration_resolution_check": "XGD-1.1.0 has no explicit rule that the image resolution must match the resolution of the device's calibration images; the effective-scale envelope is profile-level. Recorded as a limitation, not changed (motivated by evaluation outputs).",
+ "interpretation_limits": [
+  "How the provider produced 316x332 1호기 images (resampling, cropping or another acquisition setting) is unknown.",
+  "Without evaluation labels, a stop cannot be called a justified block or an over-block.",
+  "Cross-reference states describe signal similarity only; they are not evidence of a device-label error and are not used for routing."
+ ]
+}

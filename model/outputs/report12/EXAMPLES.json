@@ -1,0 +1,200 @@
+{
+ "labels_read": 0,
+ "examples": [
+  {
+   "stem": "001_20200728_123129(2)",
+   "image": "data/extra_hold65/raw/001_20200728_123129(2).bmp",
+   "display_v3": "outputs/report12/examples/001_20200728_123129(2)_v3.png",
+   "calibration_id": "3호기",
+   "profile": "dfl_src12",
+   "chosen_for": "ACCEPT: extra 3호기 image, quality normal",
+   "decision": "ACCEPT",
+   "reason": [
+    "검출 신뢰도 0.530 ≥ CRC 임계값 0.489, 등급 QUALIFIED, 품질·배율 정상"
+   ],
+   "trust": 0.5297644138336182,
+   "detections": [
+    {
+     "bbox_xyxy": [
+      330.839298248291,
+      201.75446140766144,
+      341.9065818786621,
+      213.08032500743866
+     ],
+     "center": [
+      336.37294006347656,
+      207.41739320755005
+     ],
+     "confidence": 0.5297644138336182
+    }
+   ],
+   "quality": {
+    "signals": {
+     "Q1": 6.875227451324463,
+     "Q2": -3.0190443992614746,
+     "Q3": 1.0092878341674805,
+     "Q4": -0.05058879667798191
+    },
+    "z": {
+     "Q2": 1.5340657040382235,
+     "Q4": -2.3842826635453442
+    },
+    "state": "NORMAL"
+   },
+   "signals_of_disagreement": {
+    "residual": false,
+    "seed": false,
+    "view": false,
+    "v3only": false,
+    "bundle": false,
+    "spread": false,
+    "none": false
+   },
+   "localization_spread": [
+    0.48206489218642223
+   ],
+   "model_calls": 8,
+   "native_resolution_registered": true
+  },
+  {
+   "stem": "001_20200622_203319(4)",
+   "image": "data/raw/001_20200622_203319(4).bmp",
+   "display_v3": "outputs/report12/examples/001_20200622_203319(4)_v3.png",
+   "calibration_id": "3호기",
+   "profile": "dfl_src12",
+   "chosen_for": "REVIEW: development 3호기 image, prediction disagreement",
+   "decision": "REVIEW",
+   "reason": [
+    "검출 신뢰도 0.518 ≥ CRC 임계값 0.489, 등급 QUALIFIED, 품질·배율 정상",
+    "잔여 후보/예측 불일치: 영상 검출 완결성 미확인"
+   ],
+   "trust": 0.5180522898832957,
+   "detections": [
+    {
+     "bbox_xyxy": [
+      363.0992774963379,
+      208.40957236289978,
+      374.6472816467285,
+      219.6635981798172
+     ],
+     "center": [
+      368.8732795715332,
+      214.0365852713585
+     ],
+     "confidence": 0.5926955938339233
+    },
+    {
+     "bbox_xyxy": [
+      372.88133239746094,
+      275.9632086753845,
+      384.0725555419922,
+      287.90590596199036
+     ],
+     "center": [
+      378.47694396972656,
+      281.93455731868744
+     ],
+     "confidence": 0.4959774911403656
+    },
+    {
+     "bbox_xyxy": [
+      366.7778778076172,
+      238.30258512496948,
+      378.0030212402344,
+      249.89571332931519
+     ],
+     "center": [
+      372.3904495239258,
+      244.09914922714233
+     ],
+     "confidence": 0.46548378467559814
+    }
+   ],
+   "quality": {
+    "signals": {
+     "Q1": 7.279434680938721,
+     "Q2": -3.111046552658081,
+     "Q3": 1.2096285820007324,
+     "Q4": -0.0386412047877157
+    },
+    "z": {
+     "Q2": -0.4929001461990943,
+     "Q4": 0.4919373019010281
+    },
+    "state": "NORMAL"
+   },
+   "signals_of_disagreement": {
+    "residual": false,
+    "seed": false,
+    "view": true,
+    "v3only": false,
+    "bundle": true,
+    "spread": false,
+    "none": false
+   },
+   "localization_spread": [
+    0.3690250343005529,
+    0.3166863540148243,
+    0.3586394062638148
+   ],
+   "model_calls": 8,
+   "native_resolution_registered": true
+  },
+  {
+   "stem": "002_20200905_123103(4)",
+   "image": "data/raw/002_20200905_123103(4).bmp",
+   "display_v3": "outputs/report12/examples/002_20200905_123103(4)_v3.png",
+   "calibration_id": "1호기",
+   "profile": "dfl_src3_2",
+   "chosen_for": "FULL: evaluation 1호기 image, unregistered resolution",
+   "decision": "FULL_REINSPECTION",
+   "reason": [
+    "보정에 등록되지 않은 native 해상도/방향",
+    "촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단"
+   ],
+   "trust": 0.6532176733016968,
+   "detections": [
+    {
+     "bbox_xyxy": [
+      242.64404106140137,
+      145.4628872871399,
+      253.2619903087616,
+      156.1383694410324
+     ],
+     "center": [
+      247.95301568508148,
+      150.80062836408615
+     ],
+     "confidence": 0.6532176733016968
+    }
+   ],
+   "quality": {
+    "signals": {
+     "Q1": 5.5201497077941895,
+     "Q2": -4.296150207519531,
+     "Q3": 0.16423135995864868,
+     "Q4": 0.10765038467908424
+    },
+    "z": {
+     "Q2": -0.3172815261210416,
+     "Q4": -6.150971291429365
+    },
+    "state": "FULL_REINSPECTION"
+   },
+   "signals_of_disagreement": {
+    "residual": false,
+    "seed": false,
+    "view": false,
+    "v3only": false,
+    "bundle": false,
+    "spread": false,
+    "none": false
+   },
+   "localization_spread": [
+    0.19002040758223984
+   ],
+   "model_calls": 8,
+   "native_resolution_registered": false
+  }
+ ]
+}

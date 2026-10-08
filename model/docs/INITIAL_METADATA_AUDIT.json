@@ -1,0 +1,12 @@
+{
+  "file": "data/initial/coco_yolo26s.pt",
+  "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "path_fields": [
+    "git.root",
+    "model.args.data",
+    "model.args.save_dir",
+    "train_args.data"
+  ],
+  "values_not_printed": true,
+  "source": "packaged generic COCO initialization; not locally generated checkpoint"
+}

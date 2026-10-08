@@ -1,0 +1,33 @@
+{
+ "time": "2026-10-06T05:38:41.361512+09:00",
+ "amendment": "RESUME_AMENDMENT_01 (implementation fix after a stop; before any trace05 training or result)",
+ "stopped_at": "2026-10-06T05:09:58+09:00 trace05_training: RuntimeError Completed cache is immutable: outputs/followup/train/trace05/DATA_MANIFEST.json",
+ "cause": "common.publish compares re-generated in-memory records (mark positions as tuples) with the JSON-loaded manifest (lists); identical content was rejected. prepare() had already verified every existing trace05 image pixel hash and label byte equality before reaching publish.",
+ "fix": "new wrapper experiments/followup/train_trace05_resume.py applies JSON normalization (as atomic_json does when writing) before the same registered comparison, then calls the unchanged registered train_trace05.main(); a real difference is still rejected",
+ "unchanged": [
+  "experiments/followup/train_trace05.py",
+  "experiments/followup/common.py",
+  "outputs/followup/train/trace05/TRAIN_LOCK.json",
+  "outputs/followup/train/trace05/DATA_MANIFEST.json",
+  "outputs/followup/ANALYSIS_EXECUTION_LOCK.json",
+  "data/followup_trace05/*",
+  "src/train_dfl.py",
+  "config.yaml"
+ ],
+ "hashes": {
+  "experiments/followup/train_trace05.py": "89bab21853fdc19e75d0bfa2d4787cc6ca7b05a7534180f2909d6c33822daa52",
+  "experiments/followup/common.py": "b0bcc16613f69976b70f56340857209fbd8c41d4c4b8d52227a33930f7546fd1",
+  "outputs/followup/train/trace05/TRAIN_LOCK.json": "0117df764fa81ff16df88539088e42ae5d8da5cb660f073d59039f4318572255",
+  "outputs/followup/train/trace05/DATA_MANIFEST.json": "e8f83de3bc1701d47db74ff2f89ee63b0c0775cedeb1e086b51b09a62b53a22c",
+  "outputs/followup/ANALYSIS_EXECUTION_LOCK.json": "63b2ffacdd62096bb8aac2097c06e4d8168b589315b88a499b6c2e488ddb6c28",
+  "experiments/followup/train_trace05_resume.py": "7ba5e28ac7b45d5b256fb394be288e464b019e9a11554142aa74f356471d7577",
+  "experiments/followup/run_resume.py": "f69c1a3677fdd065be7e1d8a4800b88c2e887b8548d53c832ec80405924a0998"
+ },
+ "remaining_registered_order": [
+  "trace05_training",
+  "trace05_raw",
+  "final_comparison (analyze final -> complete)"
+ ],
+ "screen_results_seen_before_resume": "yes: outputs/followup/comparisons/screen_* summary was read at 05:3x KST by the resuming session; the selection rule, candidates and gates are those sealed at 03:41 (no value added or changed)",
+ "evaluation79_GT_reads": 0
+}

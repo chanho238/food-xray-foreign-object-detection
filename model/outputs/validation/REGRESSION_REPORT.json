@@ -1,0 +1,159 @@
+{
+ "families": {
+  "DFL-B": {
+   "prediction_equality_vs_X14": {
+    "compared_image_conditions": 7200,
+    "box_count_mismatches": 0,
+    "max_abs_diff": 0.0
+   },
+   "native_equality_vs_X1": {
+    "box_count_mismatches": 0,
+    "max_abs_diff": 0.0
+   },
+   "outcome_mismatches_vs_sealed_per_image": 0,
+   "decision_metric_max_abs_diff_vs_X14": 0.0,
+   "qualification": {
+    "3호기": {
+     "worst_seed_3px": 0.9833333333333333,
+     "FP_per_image": 0.03666666666666667,
+     "CRC05_coverage": 0.6481481481481481,
+     "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+     "qualification": "QUALIFIED within envelope (device-conditional)",
+     "equals_X14": true,
+     "analyzer_replication_max_abs_diff": 0.0
+    }
+   }
+  },
+  "DFL-A": {
+   "prediction_equality_vs_X14": {
+    "compared_image_conditions": 16128,
+    "box_count_mismatches": 0,
+    "max_abs_diff": 0.0
+   },
+   "outcome_mismatches_vs_sealed_per_image": 0,
+   "decision_metric_max_abs_diff_vs_X14": 0.0,
+   "qualification": {
+    "1호기": {
+     "worst_seed_3px": 0.9973118279569892,
+     "FP_per_image": 0.008064516129032258,
+     "CRC05_coverage": 0.9827586206896551,
+     "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+     "qualification": "QUALIFIED within envelope (device-conditional)",
+     "equals_X14": true,
+     "analyzer_replication_max_abs_diff": 0.0
+    },
+    "2호기": {
+     "worst_seed_3px": 0.9966555183946488,
+     "FP_per_image": 0.016666666666666666,
+     "CRC05_coverage": 0.9827586206896551,
+     "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+     "qualification": "QUALIFIED within envelope (device-conditional)",
+     "equals_X14": true,
+     "analyzer_replication_max_abs_diff": 0.0
+    }
+   }
+  }
+ },
+ "deployment_artifacts": {
+  "dfl_src12": {
+   "3호기": {
+    "N": 100,
+    "level": "STABLE",
+    "qualification": "QUALIFIED within envelope (device-conditional)",
+    "equals_regression": true,
+    "lambda_by_seed": {
+     "17": 0.48867182930310565,
+     "29": 0.5680331190427145,
+     "43": 0.5155029992262522
+    },
+    "estimated_risk_by_seed": {
+     "17": 0.01649164171850197,
+     "29": 0.02366145986835642,
+     "43": 0.037588213090935414
+    },
+    "ltt_by_seed": {
+     "17": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.489)"
+     },
+     "29": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "NOT_ESTABLISHED"
+     },
+     "43": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "NOT_ESTABLISHED"
+     }
+    }
+   }
+  },
+  "dfl_src3_2": {
+   "1호기": {
+    "N": 124,
+    "level": "STABLE",
+    "qualification": "QUALIFIED within envelope (device-conditional)",
+    "equals_regression": true,
+    "lambda_by_seed": {
+     "17": 0.5083582599957784,
+     "29": 0.597292939821879,
+     "43": 0.5262459715207418
+    },
+    "estimated_risk_by_seed": {
+     "17": 0.007891894099784328,
+     "29": 0.007891894099784328,
+     "43": 0.007891894099784328
+    },
+    "ltt_by_seed": {
+     "17": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.508)"
+     },
+     "29": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.597)"
+     },
+     "43": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.526)"
+     }
+    }
+   },
+   "2호기": {
+    "N": 100,
+    "level": "STABLE",
+    "qualification": "QUALIFIED within envelope (device-conditional)",
+    "equals_regression": true,
+    "lambda_by_seed": {
+     "17": 0.5961888432502747,
+     "29": 0.5508423546950022,
+     "43": 0.6273256540298462
+    },
+    "estimated_risk_by_seed": {
+     "17": 0.00781907894736842,
+     "29": 0.01563815789473684,
+     "43": 0.01563815789473684
+    },
+    "ltt_by_seed": {
+     "17": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.596)"
+     },
+     "29": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.551)"
+     },
+     "43": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.627)"
+     }
+    }
+   }
+  }
+ },
+ "raw_path_check": {
+  "images": 100,
+  "max_abs_diff": 0.0,
+  "identical_images": 100
+ },
+ "REGRESSION_PASS": true
+}

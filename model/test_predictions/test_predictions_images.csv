@@ -1,0 +1,80 @@
+﻿image,device,date,decision,objects,confirmation_scope,completeness_status,product_pass_certified,reason,version
+001_20200922_163332(2),3호기,20200922,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+001_20200922_163335(3),3호기,20200922,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200904_230054(2),2호기,20200904,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200904_230057(6),2호기,20200904,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200904_230105(4),2호기,20200904,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003315(2),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003319(2),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003323(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003327(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003331(2),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_003335(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043156(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043200(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043204(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043208(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043212(1),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_043216(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083407(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083410(5),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083413(6),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083416(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083419(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_083422(4),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123055(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123058(4),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123102(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123103(4),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123105(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123107(5),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질 경계 구간(X12 z 3~6) → 자동 확정 제한,XGD-1.2.0
+002_20200905_123108(4),2호기,20200905,REVIEW,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질 경계 구간(X12 z 3~6) → 자동 확정 제한,XGD-1.2.0
+002_20200905_123111(6),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_123112(0),2호기,20200905,REVIEW,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질 경계 구간(X12 z 3~6) → 자동 확정 제한,XGD-1.2.0
+002_20200905_163920(4),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163922(9),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163924(2),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163926(4),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163928(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질 경계 구간(X12 z 3~6) → 자동 확정 제한,XGD-1.2.0
+002_20200905_163929(7),2호기,20200905,REVIEW,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질 경계 구간(X12 z 3~6) → 자동 확정 제한,XGD-1.2.0
+002_20200905_163932(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163932(9),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163936(2),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163936(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163939(7),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_163940(2),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203836(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203840(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203844(2),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203848(4),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203856(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_203900(3),1호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204033(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204039(5),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204042(9),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204046(0),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204049(1),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200905_204052(3),2호기,20200905,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003059(0),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003114(0),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003114(8),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003117(3),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003118(7),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003120(8),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003122(7),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003124(0),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003126(8),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003127(3),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003130(7),2호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200906_003132(7),1호기,20200906,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184813(1),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184815(7),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184818(2),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184823(7),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184826(3),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_184828(8),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_204635(5),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_204640(0),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_204644(5),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_204649(0),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0
+002_20200907_204653(4),1호기,20200907,FULL_REINSPECTION,1,detected_object_positions_only,NOT_CERTIFIED,False,보정에 등록되지 않은 native 해상도/방향 | 촬영 품질이 검증된 운영 범위(X12 정상 envelope) 밖이거나 계산 불가 → 자동 판정 중단,XGD-1.2.0

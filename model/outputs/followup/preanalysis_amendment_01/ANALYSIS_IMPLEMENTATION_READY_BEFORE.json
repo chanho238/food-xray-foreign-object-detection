@@ -1,0 +1,1 @@
+{"time": "2026-10-06T03:45:28.224293+09:00", "lock_sha256": "f8d693c81c03348bbe10fffd5dda5e40436dbc2a638df3b235c3640fd29a047a", "policy_candidates": 29, "host_regression_tests": 82, "fresh_installed_regression_tests": 82, "next_stage": "locked CPU comparisons only after all requested raw predictions complete", "formal_qualification": "UNQUALIFIED", "evaluation79_GT_reads": 0}

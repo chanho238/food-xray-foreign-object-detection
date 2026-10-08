@@ -1,0 +1,803 @@
+{
+ "purpose": "추가 확인용: 대회 제공 라벨 영상 500장 중 XGD-1.2.0의 개발·선택·보정·평가에 쓰지 않은 3호기 65장(과거 모델 버전의 내부 보류 시험에 쓰인 적 있음). 최종 모델 고정 뒤 한 번 채점. 같은 공급처·재촬영 시험편이 섞일 수 있어 독립 시험이 아니다.",
+ "source": "대회 제공 BMP와 TXT(라벨링 6종 세트/labels) 원본 바이트",
+ "count": 65,
+ "devices": [
+  "3호기"
+ ],
+ "dates": [
+  "20200727",
+  "20200728",
+  "20200810",
+  "20200811",
+  "20200814",
+  "20200815",
+  "20200818",
+  "20200819",
+  "20200821",
+  "20200826",
+  "20200831"
+ ],
+ "records": [
+  {
+   "stem": "001_20200727_204954(7)",
+   "device": "3호기",
+   "date": "20200727",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "03d3704d9fab82fbbebcfb4440bf31787ef09e917642484f631f76dcfbfa2eb0",
+   "label_sha256": "e7eff7083839c98b26bf98bb799d9a78e223f57a197ee6f5616f718d2b2efcbe",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200727_204958(2)",
+   "device": "3호기",
+   "date": "20200727",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "f4f6c0afdf897f16e426a87f492c917a885481af4cde00cf413178e06a12f84d",
+   "label_sha256": "7c22c83dda144996b84cc981b95aeaa34a4882d70ce5d7b2a4e7848896af828e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_014351(3)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "09c079821ed220c3f464e2fee229162dae868c8a7086636b23a2c91dccf6b3c3",
+   "label_sha256": "9bcc10677f47f4521203cb677e869359cfa09928b642172f2c68d6e9df92c3b8",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_014355(2)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "006d7d693986c626b618b5178a0db0fffe61aadda0d41b88a1f3daa33c35c1ab",
+   "label_sha256": "bb1dab65b582ac83718aabe6a3060632a03b804b4d82b08458a64d637fb944df",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_043138(3)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "096b78d8d8a68dc3c4f4caa2bb09ac075114e31bbdad1fe64599886a7edc356b",
+   "label_sha256": "7b6ecebd7e7184fb6278d726d3cad336df8d2f13db63cf4e31f6b6fabd1ac167",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_043141(5)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "b24e834340c780efd64eaa8cee1b438e6a2701f9b70c5ce9c3349317ab0aa753",
+   "label_sha256": "be1cb4398577ce18eb890068bf8241ac01ae4621e69fa5b539fc7d444516076b",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_083108(2)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "8cc07b26e98e731d0a1c8979e5286558e4eb98347777f2f4dfb84068d0fc304f",
+   "label_sha256": "6c030cdf9853e221bc65063e2de69405ba0ef0d93dcc88712acdb27d217645ee",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_083116(1)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "661853cdfc2fc9da917edc1be0f7f07ea0283769d9f17a1e6f688a1d5812c903",
+   "label_sha256": "931ff79ba853d9207ce8b3f5cd0d4112b4f01ac5f5091f021423132f9452db35",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_123129(2)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "852ac73ce25daa263a147294418a0711451d2e44ab640ab394127ee5e9eb4fa5",
+   "label_sha256": "70d27b99bdbc326a563c40e157973b20cfe0687b5e647f9afeae4a6f0b1924b9",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_123132(4)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "6ece35ae97321d8bace52bb56361c6558ef0c85ac9b93f9718d3471eb9cbe81d",
+   "label_sha256": "058bf9a6200ff85308c0e5d4ea081fca71526dfe8301271bedcd5ad9dd57f848",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_163910(5)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "37f027878025b20d1f98e7edc158be8415e3d613e179db12fa59ae80a41e7237",
+   "label_sha256": "ddd4179a85a6605592245fb3dd830fca139a6aa7cb3896509ea13625dc492cb2",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200728_163913(6)",
+   "device": "3호기",
+   "date": "20200728",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "73ee0523fc7b3b9fe0e823a7882f7a2a18176c685df49ab9bf92d5a4960d9011",
+   "label_sha256": "2625178cafa7a12ac3b5e7099fa2f65c5c2773598406085f49fc7e068445d3a8",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_085043(8)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "9290b0442697b3d15d808ac4a72dad3f74d893884108b7e23c2785c1c53baa91",
+   "label_sha256": "a654c9d50b03777d99441a0bf11cc1d84ddbdce6aa56f292b728a9950e1df2ba",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_123047(8)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "bf270759f570037cf7c1afe71cee25b6da11598a752a65b6b7f1f58d043a5f99",
+   "label_sha256": "43c61aee738698dd8dfa98ca38d8c1ac1f6490bc4b08e42213bf21d240577196",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_123051(3)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "4d7e58ef381c9d0cba8eb6f676b43c9c4abf96a46f9afa4ba2d585740673ba82",
+   "label_sha256": "054c6291c49443e19cec6f7677af7cf267abeaad0fb2cdb3e04a422e5f289db3",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_163112(8)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "020b37e3dee5ee824b12df9a77c22efbff8e96758c38378aa3241cb7ddf89b84",
+   "label_sha256": "a06cdac9a0845120a41b9ce49b4db9a01f7ed46a0d33297c2c2b61f8f9aa31f4",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_163116(0)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "54b577e3130b11aceed2b864241332c7ccad602a2279039a9f09e1e5c867ad0f",
+   "label_sha256": "a1eae7998e98eb89cf5bf911ab96040096ce2b0a8f424e72cdcd41b98bc2e0c6",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_203208(7)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "2155f776869e5aaba52858ea48da3ce4fd062e7012702f92ecdf70e0e01545d1",
+   "label_sha256": "bf17e26606f984f0eb8c16c594b3ad24b25a5aea69fde4c7ba74ae5caba93807",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200810_203212(6)",
+   "device": "3호기",
+   "date": "20200810",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "8756acf6e6d0a930fe56a201998fb152d066ee455a2af2fc1da8dca3abe015f3",
+   "label_sha256": "7b11439d8c3e57af3f53f53c8c36df4d705b576b384a1771b663ef175a059537",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200811_003323(2)",
+   "device": "3호기",
+   "date": "20200811",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "b7a927bb323e617a6cd58f8f6dcd744f2d0d0407b410a22b3b2db6753cb704d6",
+   "label_sha256": "71570a6725f76902a3fc0594c8a10085381fa19480b17805335f8235dbaca7b1",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200811_003327(0)",
+   "device": "3호기",
+   "date": "20200811",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "cd760373ea98175418e82b7ad9bc2ac3addba77d8d26fed6d613c82b95df845e",
+   "label_sha256": "c3e746735544ce54d24b69c56c12eec914e85a4c0002b24fcd5ca1d7f6fe24a2",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200811_043037(3)",
+   "device": "3호기",
+   "date": "20200811",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "ca8d30952af457806b80ab82ce41ba89935ed319fc3cc4070f2972f08b0fe787",
+   "label_sha256": "defef782a150cf5242a4b35db0c136ac2757e65fcda3b42ab121fbd5af55bf02",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200811_043041(6)",
+   "device": "3호기",
+   "date": "20200811",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "06b08ceff216c48234521089adb7153fefd9907a059151152a8bb71e8a0157a2",
+   "label_sha256": "f582c3afa19ac2d5f9036e873537e39d1ab7c6bcb1bc56ca440386c4865a4324",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_033012(7)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "437c555649ed56ef833fab08a572ed33e7c31fbce738da8beedaaa9f9987acbc",
+   "label_sha256": "d31a3b5c698dbe275e736d0862f617e7ef28816885fe8e193d77eafbd47a1812",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_033016(6)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "604737c6b0ff8e4d188c5a833aff1dddacecb9efca68366c9cf67be9409ded94",
+   "label_sha256": "b77971e1960a78423d90464e8e952e65ce0d38852e2702fedab06bbc09736bce",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_043321(6)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "15cc012890d39e079a041eb37af9c68b1ff0cedbd9d570ed3521dba6b657fae5",
+   "label_sha256": "746eacc25892b16278ee07711fb32f0816534013d40367549da4c22ebcbea40e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_083045(8)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "2529fde3baeadd854a37530bf35f086cf12e887e09e394ae34fff795255a5479",
+   "label_sha256": "96701b9b2b96bffa811b0c1a320b76de260530354b55651778ac2121e0326bfc",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_083051(9)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "744f309a63e84743fce63ea5c804623fd0b293a6279f5b83a06402826352cf1b",
+   "label_sha256": "ff056ff9753bc4ccf3127b5a3ca519d858987f6d9147418bbcd4bca8a21a729a",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_123136(2)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "ff1be609bfb7c6ae6bf0bfb240f4309ab537cd43939b8bf56be36a114e345fed",
+   "label_sha256": "c96a1caa055296533bdfba05146cdbf49026aff13a3f0a9ab088818d5af63d26",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_123143(5)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "33c84f79c32c7ead7aec4b754b4444713d897d2526f9ad39cbd6982bd1a069e0",
+   "label_sha256": "07b2e31f986f862e485334c9e7059d7607acececd1a470153e0fe3d87d4e034c",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_163101(7)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "7f3d8aed925f3797c08d0074c049c6cdc727c4c0addd0848bb77ae39f3d5adb2",
+   "label_sha256": "376a48d59221a76f6581c6ebd3760b9d224a5a4da0f45a88bab670c6cca7c6b9",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_163105(1)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "003fb52cdab399a8397014275b05d6d94651c100d3dc299287c111858976938f",
+   "label_sha256": "9c76f40b49d86d8156ffc762803e0dcdbd134f0595f10258125c5f33a14546b9",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_203438(9)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "1fe6082ffde7585d851b6c2f261c5a279f93f3ca11962e79ebc860e2922f0862",
+   "label_sha256": "1da8c6742ab6442f50ba7a37064895aa7b9fb0f8b9b23d63489bb24a07b26045",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200814_203442(4)",
+   "device": "3호기",
+   "date": "20200814",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "324ac3bbc22f05d0ecee1ab1bded5782fb77136e78fa9c3c0a171fc36525560f",
+   "label_sha256": "cc2b2d600453d310b89229c9367614928a98702c1f9119ef831742d96ca403ba",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200815_003438(6)",
+   "device": "3호기",
+   "date": "20200815",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "a573f0c691f0b7388bf836ce77eef063131058da79469c2d88e06c07c3c50994",
+   "label_sha256": "c55e999f1bcdab9f5dccacb8f2321cca38a707116db964b82afcde09db825d81",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200815_003529(0)",
+   "device": "3호기",
+   "date": "20200815",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "5610178b080fad0de9f61cdc67805c946081a9c8f041b0d6a3e0ad35e936a970",
+   "label_sha256": "4ccd824565057357e90edf9a498c8ff4730d043bb4d94202d34bd4bd61585ae0",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_083145(2)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "0a9ceb19f42f445da7f4e2315ffd2520b68c2f6b4ce39897dce5608f1154ec9e",
+   "label_sha256": "725806869f2192ba19353e45e783a3dba1543935e45d51b9aa503d732d63185e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_083159(7)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "98f55291350525f3b8838b05370b7001da6023fa428da80ee358fd9b921d4f24",
+   "label_sha256": "597d8bbc0b5692604f309cd00cfdf3f2569847c3191b40f785cb62ff8d09906e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_123634(4)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "a84eee264b359f98b6b93e1b5d01f7d6a8cc6667b19125986ab2449aa66a5ed8",
+   "label_sha256": "539f75795012b57d4df855cc386218668f83e1f21597c632ca4200305fb1ac00",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_163230(6)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "5812ec9a4b6ba4ef715597e2d1677a3eb9158734e9a3ad4a06674200ff9b38d0",
+   "label_sha256": "fdd7e0a9b707656513a585c0b89cf97764fda0bbb6e5fc97785a6a5a31b034c7",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_163233(9)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "deca16358dd48af8f5251dc9640c7f83e61e81afb1ff6a7fc8b086aaedc54563",
+   "label_sha256": "e9e547536d81e00588c8d237f5621c5e26446fd64ded0877a24b89c96ae96d61",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_203601(4)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "ffa430b64d165c8d1fa9148640bd2e7af4fed80c46ea1b0318d5857257374cff",
+   "label_sha256": "6a5a06cc4af002f1b6d83963479f5e1ec734df09636eaf1bf445bf8f98a69d55",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200818_203607(4)",
+   "device": "3호기",
+   "date": "20200818",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "c96b62968fa4ccb8caed0e97844d25e7f6bcfac14a8f4cbc49bcf9c76583598a",
+   "label_sha256": "397f272e5ca620e985ee1b4a482d94f0ed9e1456458da2739fce7ac477227b07",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_003039(4)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "2c9fe592ba889b5eb8edb7829b95af041a73de09bee09759554900643ee26e07",
+   "label_sha256": "fce7b7f6ad7274739b21aad385ba03b8445eca502df9b624877d6a257b3a8e36",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_003044(1)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "e87cadaaeb6c302e700092101961c768f8ebc1b82bd7a49ef139ac2786fb796f",
+   "label_sha256": "77ed8e35a12f69a1576cd57426d348082d82fd448d0523c586c38d7ba08d55f8",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_043209(9)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "c6fc640577b45e26e21fa5ad8c3144fab5e5cb4a9dd820701d1a85482f054d77",
+   "label_sha256": "4483611773c3f7b64e91800e64f19dbd5496f545021861d2c653ad958da4c59e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_043216(0)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "a9587fc84896fdb3f81cbc30b9739ef00898599d4edacc5a8a0420ff3a61e73f",
+   "label_sha256": "96095c8f974ae4d3788f14bb99121c90452db13987f6afe86b5bba7efad1a04e",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_083353(5)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "bbd60721419f3c48dbb31168ba5c69bf6c78d20253fd4d6d68fe50be15c003be",
+   "label_sha256": "f92cd6c218ac945a77e49196e4a89706248fc5b505338d32ffda8d7987181782",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_083401(0)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "31fc7a32e1161e170c50d5fd5bd87a5f1b6e0c58616f688dc1107fe4fa335075",
+   "label_sha256": "616fe924c9256301664557b8b81ee793130f8da0b5bbf5a2c593c7b2daf5ae4a",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_124414(0)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "0992265a3431c78433ea15e12ee830e29ff915b3fadf24856d10f051947eedb9",
+   "label_sha256": "41f62573168a16b422ae1c2d9285325eaea08912597f99bbdcf7060900cf7fab",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_124415(9)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "f42837e506b2d04f5614f4280b59ef3df506cbb883904378ed1e108cde9caac5",
+   "label_sha256": "ec4d5cbd9bf43e7ee4ae56d777da847b443e68d01e1d597f958ea4cc22bae193",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200819_162723(4)",
+   "device": "3호기",
+   "date": "20200819",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "09390b56371e7f11f132c22dd57f049d3f79067c66e4212fb0b1182cbb21ce0a",
+   "label_sha256": "d980a852853dc8da586f623e172ad11cee07d7e160c1c8fd57d3281b598c4316",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200821_150525(5)",
+   "device": "3호기",
+   "date": "20200821",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "00dd910fe498ec69bfc964eb451246e5cf1361e3f617660525dc118ee8d114bf",
+   "label_sha256": "ba05f9bed411edb5c665ef8c8ddb43aca91d0da5e0509f57843546c2a43311f7",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200821_150529(4)",
+   "device": "3호기",
+   "date": "20200821",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "ecd118c907039cf3437d07ae16f87bbaf1ba201840b4a83f543db85e24214b4f",
+   "label_sha256": "0c6fbf823ae35f0ae97e7cec3ab05dc81e42869a6eab4da3fac05ac43081f171",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200821_163349(7)",
+   "device": "3호기",
+   "date": "20200821",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "319586f2ba1ebdfaa654d789f31952412c81931d709c1bd9721b635861487b33",
+   "label_sha256": "fefb863d8f21b6059a222cdea1e01550a303a4027d882be33a84425e677a2684",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200821_163353(8)",
+   "device": "3호기",
+   "date": "20200821",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "70ce15246f298768bf7e72be1c254f070b80f8a778068abba0c897bc6f5e7d2c",
+   "label_sha256": "d97f9ee61b4f1853866a4692f325ff287cdf936e587e800637985076fd5aa30c",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_023328(3)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "a28f162bab086a2ef8360db6f6d267ede7fd96763eb1ece2eb3135fe1db62940",
+   "label_sha256": "c7f6ec4c4ae53a14aa23bd437294ab7f2843d29183bc01685112f13e83f6303f",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_023332(5)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "1a2478a51ed68378478d97677d7b3c90dcc7f073514c6c82098ef3c37cf60757",
+   "label_sha256": "e3ec3ae34c7fa7a375cacd724834b6d818b17fefe19fd4aefa2b19001ae55774",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_043252(8)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "e6952e6b02593308d5637237a4d0a98c3c7ce8c7ef326205a360288c3a2fa429",
+   "label_sha256": "1c7aceddab50acb6055eafe7bed488dccdc3bbf45dcd649ccfc6b39163df7117",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_043255(8)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "3f78091c534e15b620ff751c5ac7bbd4d5420e0a85619805507a34979822d1ae",
+   "label_sha256": "485bad587dc87e4249e9db03b0a499fab0a7dfddf77701c19e0a8dd8f6a01f96",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_123711(3)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "3d14609e245f2f1ec1b5696d851bc1b0cd123f2564b623389dc959b70ba12f16",
+   "label_sha256": "5b78b13888514682877becd4d1c39d7e47402dc1387fb1a1159c2a9d57610d47",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200826_123714(5)",
+   "device": "3호기",
+   "date": "20200826",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "0859717c626098127bfb26f7ca43cb79dc71d7a0f3ac7ea2f7aa58712bae479b",
+   "label_sha256": "3c695c98a38c181ad3469014a7a1da344acf0dd0d78264f262b0e7316b0d5f18",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200831_083711(6)",
+   "device": "3호기",
+   "date": "20200831",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "c1f6ad5e80091a404637849aa87e3a9acde81c7a10510c359d0da134e3b8a10c",
+   "label_sha256": "4c5cf45e3fd99d678324f5b5af5975d77cdfc922da027b26068e447b13e5b85c",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200831_083714(8)",
+   "device": "3호기",
+   "date": "20200831",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "36c2bb375f8a6e62712a81a4e7c9ecb5a854e38d9e98e837521f5a0331399a87",
+   "label_sha256": "a2d9c4a45bd6d4b33403c3be38c2f17539c2e755e3b1092aab005e73056b633c",
+   "GT_objects": 1
+  },
+  {
+   "stem": "001_20200831_123316(5)",
+   "device": "3호기",
+   "date": "20200831",
+   "resolution": [
+    576,
+    444
+   ],
+   "raw_sha256": "af01421d115b6a24fda6cf2ee03fed8c670eac16a49046785ca94a85358cd9ab",
+   "label_sha256": "88533991cf9b376c6dde4a45571c48435156e7fdb8ac4ac99eea13811248c793",
+   "GT_objects": 1
+  }
+ ]
+}

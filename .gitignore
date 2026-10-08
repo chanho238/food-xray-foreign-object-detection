@@ -1,0 +1,17 @@
+# KAMP dataset, labels and anything derived from images: never commit
+model/data/raw/
+model/data/labels_orig/
+model/data/extra_hold65/raw/
+model/data/extra_hold65/labels/
+model/data/clean_v3/
+model/data/v3tr_orig/
+model/data/initial/
+model/tools/x14_records/provider_labels/
+*.bmp
+# weights and runtime outputs
+*.pt
+*.pth
+model/outputs/reproduction12/*/runtime/
+model/outputs/followup/rerun/
+__pycache__/
+.pytest_cache/

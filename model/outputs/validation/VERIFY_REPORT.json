@@ -1,0 +1,37 @@
+{
+ "preprocess": {
+  "v3_checked": 435,
+  "v3_mismatch": [],
+  "v3tr_checked": 356,
+  "v3tr_mismatch": []
+ },
+ "detections": {
+  "DFL-B": {
+   "profile": "dfl_src12",
+   "image_runs": 300,
+   "box_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "trust_imgsz_outcome_mismatches": 0
+  },
+  "DFL-A": {
+   "profile": "dfl_src3_2",
+   "image_runs": 672,
+   "box_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "trust_imgsz_outcome_mismatches": 0
+  }
+ },
+ "raw_bmp_path": {
+  "images": 100,
+  "box_mismatches": 0,
+  "max_abs_diff": 0.0
+ },
+ "calibration_artifacts": {
+  "crc_dfl_src12.json": "EQUAL_LEGACY_NUMERICS_VALID_NEW_SCHEMA",
+  "crc_dfl_src3_2.json": "EQUAL_LEGACY_NUMERICS_VALID_NEW_SCHEMA",
+  "quality_reference.json": "EQUAL_LEGACY_NUMERICS_VALID_NEW_SCHEMA"
+ },
+ "VERIFY_PASS": true,
+ "reference": "original analyzer (analysis/xgd_analyzer.py) regression run 2026-10-05 20:10-20:21, stage A, clean images, X8 scale",
+ "calibration_verification_policy": "Original legacy reference preserved. Numeric invariants compared against it; new enum/version/compatibility/schema checked separately."
+}

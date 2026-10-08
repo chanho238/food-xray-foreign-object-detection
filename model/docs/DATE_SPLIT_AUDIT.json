@@ -1,0 +1,107 @@
+{
+  "dfl_src12": {
+    "train_images": 256,
+    "calibration_images": 100,
+    "image_stem_overlap": 0,
+    "groups": {
+      "1호기": {
+        "train_images": 124,
+        "calibration_images": 0,
+        "train_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629",
+          "20200714",
+          "20200715"
+        ],
+        "calibration_dates": [],
+        "overlap_dates": []
+      },
+      "2호기": {
+        "train_images": 132,
+        "calibration_images": 0,
+        "train_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629",
+          "20200831",
+          "20200901"
+        ],
+        "calibration_dates": [],
+        "overlap_dates": []
+      },
+      "3호기": {
+        "train_images": 0,
+        "calibration_images": 100,
+        "train_dates": [],
+        "calibration_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629"
+        ],
+        "overlap_dates": []
+      }
+    },
+    "physical_specimen_disjoint_certified": false,
+    "qualification_independent": false
+  },
+  "dfl_src3_2": {
+    "train_images": 132,
+    "calibration_images": 224,
+    "image_stem_overlap": 0,
+    "groups": {
+      "1호기": {
+        "train_images": 0,
+        "calibration_images": 124,
+        "train_dates": [],
+        "calibration_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629",
+          "20200714",
+          "20200715"
+        ],
+        "overlap_dates": []
+      },
+      "2호기": {
+        "train_images": 32,
+        "calibration_images": 100,
+        "train_dates": [
+          "20200831",
+          "20200901"
+        ],
+        "calibration_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629"
+        ],
+        "overlap_dates": []
+      },
+      "3호기": {
+        "train_images": 100,
+        "calibration_images": 0,
+        "train_dates": [
+          "20200622",
+          "20200623",
+          "20200624",
+          "20200625",
+          "20200629"
+        ],
+        "calibration_dates": [],
+        "overlap_dates": []
+      }
+    },
+    "physical_specimen_disjoint_certified": false,
+    "qualification_independent": false
+  }
+}

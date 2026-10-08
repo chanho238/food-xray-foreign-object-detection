@@ -1,0 +1,314 @@
+{
+ "prereg": "docs/PREREG_E8_FAILURE_GEOMETRY.md (2026-10-06 01:22 KST)",
+ "failure_definition": "unchanged (3 px, score >= 0.25)",
+ "profiles": {
+  "dfl_src12": {
+   "per_seed": {
+    "17": {
+     "failed_images": 2,
+     "image_types": {
+      "localization_only": 2
+     },
+     "missed_gt_bins": {
+      "3-5px": 2
+     },
+     "fp_bins": {
+      "<=5px": 2
+     },
+     "failures": [
+      {
+       "stem": "001_20200623_163222(9)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0821300581788593
+       ],
+       "fp_nearest_gt_px": [
+        3.0821300581788593
+       ]
+      },
+      {
+       "stem": "001_20200629_082834(2)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.393853107587116
+       ],
+       "fp_nearest_gt_px": [
+        3.393853107587116
+       ]
+      }
+     ]
+    },
+    "29": {
+     "failed_images": 4,
+     "image_types": {
+      "localization_only": 4
+     },
+     "missed_gt_bins": {
+      "3-5px": 4
+     },
+     "fp_bins": {
+      "<=5px": 4
+     },
+     "failures": [
+      {
+       "stem": "001_20200623_163222(9)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.4113569840743376
+       ],
+       "fp_nearest_gt_px": [
+        3.4113569840743376
+       ]
+      },
+      {
+       "stem": "001_20200624_003247(7)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.3390358333136505
+       ],
+       "fp_nearest_gt_px": [
+        3.3390358333136505
+       ]
+      },
+      {
+       "stem": "001_20200624_123322(3)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0477282449492162
+       ],
+       "fp_nearest_gt_px": [
+        3.0477282449492162
+       ]
+      },
+      {
+       "stem": "001_20200629_123125(2)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.566220479513455
+       ],
+       "fp_nearest_gt_px": [
+        3.566220479513455
+       ]
+      }
+     ]
+    },
+    "43": {
+     "failed_images": 5,
+     "image_types": {
+      "localization_only": 5
+     },
+     "missed_gt_bins": {
+      "3-5px": 5
+     },
+     "fp_bins": {
+      "<=5px": 5
+     },
+     "failures": [
+      {
+       "stem": "001_20200624_003303(5)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.1606772216564036
+       ],
+       "fp_nearest_gt_px": [
+        3.1606772216564036
+       ]
+      },
+      {
+       "stem": "001_20200624_123317(8)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0449240650222777
+       ],
+       "fp_nearest_gt_px": [
+        3.0449240650222777
+       ]
+      },
+      {
+       "stem": "001_20200629_082834(2)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        4.024566460636018
+       ],
+       "fp_nearest_gt_px": [
+        4.024566460636018
+       ]
+      },
+      {
+       "stem": "001_20200629_123107(1)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0462311805768163
+       ],
+       "fp_nearest_gt_px": [
+        3.0462311805768163
+       ]
+      },
+      {
+       "stem": "001_20200629_123125(2)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0951982107927405
+       ],
+       "fp_nearest_gt_px": [
+        3.0951982107927405
+       ]
+      }
+     ]
+    }
+   },
+   "all_seeds": {
+    "failed_images": 11,
+    "image_types": {
+     "localization_only": 11
+    },
+    "missed_gt_bins": {
+     "3-5px": 11
+    },
+    "fp_bins": {
+     "<=5px": 11
+    }
+   }
+  },
+  "dfl_src3_2": {
+   "per_seed": {
+    "17": {
+     "failed_images": 2,
+     "image_types": {
+      "FP_only": 1,
+      "localization_only": 1
+     },
+     "missed_gt_bins": {
+      "3-5px": 1
+     },
+     "fp_bins": {
+      ">8px": 1,
+      "<=5px": 1
+     },
+     "failures": [
+      {
+       "stem": "002_20200623_123055(5)",
+       "type": "FP_only",
+       "missed_gt_nearest_pred_px": [],
+       "fp_nearest_gt_px": [
+        24.603972690244643
+       ]
+      },
+      {
+       "stem": "002_20200624_123122(6)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.2506516695471683
+       ],
+       "fp_nearest_gt_px": [
+        3.2506516695471683
+       ]
+      }
+     ]
+    },
+    "29": {
+     "failed_images": 3,
+     "image_types": {
+      "localization_only": 2,
+      "FP_only": 1
+     },
+     "missed_gt_bins": {
+      "3-5px": 2
+     },
+     "fp_bins": {
+      "<=5px": 2,
+      ">8px": 1
+     },
+     "failures": [
+      {
+       "stem": "002_20200623_043109(4)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.7189538318518696
+       ],
+       "fp_nearest_gt_px": [
+        3.7189538318518696
+       ]
+      },
+      {
+       "stem": "002_20200623_123055(5)",
+       "type": "FP_only",
+       "missed_gt_nearest_pred_px": [],
+       "fp_nearest_gt_px": [
+        24.15426032307648
+       ]
+      },
+      {
+       "stem": "002_20200624_123122(6)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.0636882637476632
+       ],
+       "fp_nearest_gt_px": [
+        3.0636882637476632
+       ]
+      }
+     ]
+    },
+    "43": {
+     "failed_images": 3,
+     "image_types": {
+      "localization_only": 2,
+      "FP_only": 1
+     },
+     "missed_gt_bins": {
+      "3-5px": 2
+     },
+     "fp_bins": {
+      "<=5px": 2,
+      ">8px": 1
+     },
+     "failures": [
+      {
+       "stem": "002_20200623_043109(4)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.524618446131878
+       ],
+       "fp_nearest_gt_px": [
+        3.524618446131878
+       ]
+      },
+      {
+       "stem": "002_20200623_123055(5)",
+       "type": "FP_only",
+       "missed_gt_nearest_pred_px": [],
+       "fp_nearest_gt_px": [
+        24.662655644355613
+       ]
+      },
+      {
+       "stem": "002_20200624_123122(6)",
+       "type": "localization_only",
+       "missed_gt_nearest_pred_px": [
+        3.182546409526698
+       ],
+       "fp_nearest_gt_px": [
+        3.182546409526698
+       ]
+      }
+     ]
+    }
+   },
+   "all_seeds": {
+    "failed_images": 8,
+    "image_types": {
+     "FP_only": 3,
+     "localization_only": 5
+    },
+    "missed_gt_bins": {
+     "3-5px": 5
+    },
+    "fp_bins": {
+     ">8px": 3,
+     "<=5px": 5
+    }
+   }
+  }
+ }
+}

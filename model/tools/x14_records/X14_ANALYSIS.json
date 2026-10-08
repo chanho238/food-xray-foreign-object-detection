@@ -1,0 +1,2455 @@
+{
+  "created": "2026-10-05T19:51:05.061870+09:00",
+  "label": "ENGINEERING end-to-end (exploratory); within-provider",
+  "families": {
+    "DFL-B": {
+      "role": "primary",
+      "lo": 2.727272727272727,
+      "conditions": {
+        "under|clean": {
+          "detector": {
+            "mean_3px": 0.13888888888888887,
+            "worst_seed_3px": 0.043333333333333335,
+            "FP_per_image": 0.12333333333333334,
+            "FN": 258.3333333333333,
+            "P90": 3.564473975403717,
+            "P95": 3.889361780665182,
+            "pFROC3": 0.1575
+          },
+          "failure_rate": 0.9833333333333334,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9833333333333334,
+              "failure_rate_among_ACCEPT": 0.9833333333333334,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.98,
+              "REVIEW_rate": 0.02,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9666666666666667,
+              "failure_rate_among_ACCEPT": 0.9863945578231292,
+              "failure_capture": 0.016842105263157894,
+              "false_REVIEW": 0.2
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|clean": {
+          "detector": {
+            "mean_3px": 0.9877777777777778,
+            "worst_seed_3px": 0.9833333333333333,
+            "FP_per_image": 0.03666666666666667,
+            "FN": 3.6666666666666665,
+            "P90": 2.1658282648594347,
+            "P95": 2.443716070794838,
+            "pFROC3": 0.8261111111111111
+          },
+          "failure_rate": 0.03666666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03666666666666667,
+              "failure_rate_among_ACCEPT": 0.03666666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.98,
+              "REVIEW_rate": 0.02,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03666666666666667,
+              "failure_rate_among_ACCEPT": 0.03741496598639456,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.020764709392528943
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.8000000000000002,
+              "REVIEW_rate": 0.20000000000000004,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03,
+              "failure_rate_among_ACCEPT": 0.03952662145939457,
+              "failure_capture": 0.15,
+              "false_REVIEW": 0.2021609082229383
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.7799999999999999,
+              "REVIEW_rate": 0.22,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03,
+              "failure_rate_among_ACCEPT": 0.04061447811447811,
+              "failure_capture": 0.15,
+              "false_REVIEW": 0.22292561761546725
+            }
+          }
+        },
+        "over|clean": {
+          "detector": {
+            "mean_3px": 0.9611111111111111,
+            "worst_seed_3px": 0.94,
+            "FP_per_image": 0.05333333333333334,
+            "FN": 11.666666666666666,
+            "P90": 2.1459873171440593,
+            "P95": 2.4931107315936747,
+            "pFROC3": 0.7801388888888888
+          },
+          "failure_rate": 0.11666666666666668,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.11666666666666668,
+              "failure_rate_among_ACCEPT": 0.11666666666666668,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.98,
+              "REVIEW_rate": 0.02,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.11666666666666668,
+              "failure_rate_among_ACCEPT": 0.11904761904761903,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.022705947489582424
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.3333333333333333,
+              "REVIEW_rate": 0.6666666666666666,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.030000000000000002,
+              "failure_rate_among_ACCEPT": 0.08666666666666667,
+              "failure_capture": 0.6714285714285714,
+              "false_REVIEW": 0.665710872162485
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.33,
+              "REVIEW_rate": 0.6699999999999999,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.030000000000000002,
+              "failure_rate_among_ACCEPT": 0.0872972972972973,
+              "failure_capture": 0.6714285714285714,
+              "false_REVIEW": 0.6694145758661888
+            }
+          }
+        },
+        "under|blur04": {
+          "detector": {
+            "mean_3px": 0.12777777777777777,
+            "worst_seed_3px": 0.056666666666666664,
+            "FP_per_image": 0.10000000000000002,
+            "FN": 261.6666666666667,
+            "P90": 3.577491431516886,
+            "P95": 3.956058431192869,
+            "pFROC3": 0.16041666666666668
+          },
+          "failure_rate": 0.9866666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9866666666666667,
+              "failure_rate_among_ACCEPT": 0.9866666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|blur04": {
+          "detector": {
+            "mean_3px": 0.9888888888888889,
+            "worst_seed_3px": 0.9833333333333333,
+            "FP_per_image": 0.03333333333333333,
+            "FN": 3.3333333333333335,
+            "P90": 2.172076339744549,
+            "P95": 2.460147867427985,
+            "pFROC3": 0.8543055555555554
+          },
+          "failure_rate": 0.03333333333333333,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03333333333333333,
+              "failure_rate_among_ACCEPT": 0.03333333333333333,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.7999999999999999,
+              "REVIEW_rate": 0.19999999999999998,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.02666666666666667,
+              "failure_rate_among_ACCEPT": 0.03447326554610223,
+              "failure_capture": 0.17777777777777778,
+              "false_REVIEW": 0.20075963103635375
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|blur04": {
+          "detector": {
+            "mean_3px": 0.9322222222222223,
+            "worst_seed_3px": 0.85,
+            "FP_per_image": 0.04666666666666667,
+            "FN": 20.333333333333332,
+            "P90": 2.147497401291716,
+            "P95": 2.4478887752282645,
+            "pFROC3": 0.7809722222222222
+          },
+          "failure_rate": 0.18666666666666665,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.18666666666666665,
+              "failure_rate_among_ACCEPT": 0.18666666666666665,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.3066666666666667,
+              "REVIEW_rate": 0.6933333333333334,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03,
+              "failure_rate_among_ACCEPT": 0.08909444985394352,
+              "failure_capture": 0.6620370370370371,
+              "false_REVIEW": 0.6964484790571747
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|blur08": {
+          "detector": {
+            "mean_3px": 0.04888888888888889,
+            "worst_seed_3px": 0.03,
+            "FP_per_image": 0.03,
+            "FN": 285.3333333333333,
+            "P90": 3.1376536143942246,
+            "P95": 3.377364010280971,
+            "pFROC3": 0.16916666666666666
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0033333333333333335,
+              "REVIEW_rate": 0.9966666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0033333333333333335,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9966666666666667,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "rule|blur08": {
+          "detector": {
+            "mean_3px": 0.9233333333333333,
+            "worst_seed_3px": 0.8466666666666667,
+            "FP_per_image": 0.10000000000000002,
+            "FN": 23.0,
+            "P90": 2.4369858363192267,
+            "P95": 2.832772434138095,
+            "pFROC3": 0.7177777777777777
+          },
+          "failure_rate": 0.22,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.22,
+              "failure_rate_among_ACCEPT": 0.22,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.33,
+              "REVIEW_rate": 0.67,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.02666666666666667,
+              "failure_rate_among_ACCEPT": 0.14444444444444443,
+              "failure_capture": 0.6698412698412698,
+              "false_REVIEW": 0.6714737507906388
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|blur08": {
+          "detector": {
+            "mean_3px": 0.17444444444444443,
+            "worst_seed_3px": 0.0033333333333333335,
+            "FP_per_image": 0.01,
+            "FN": 247.66666666666666,
+            "P90": 1.7297508261303813,
+            "P95": 1.796599975890624,
+            "pFROC3": 0.6672222222222223
+          },
+          "failure_rate": 0.9966666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9966666666666667,
+              "failure_rate_among_ACCEPT": 0.9966666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0033333333333333335,
+              "REVIEW_rate": 0.9966666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0033333333333333335,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9966666666666667,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|resample085": {
+          "detector": {
+            "mean_3px": 0.06888888888888889,
+            "worst_seed_3px": 0.03333333333333333,
+            "FP_per_image": 0.07666666666666667,
+            "FN": 279.3333333333333,
+            "P90": 3.7527666981039736,
+            "P95": 4.106785930173324,
+            "pFROC3": 0.1725
+          },
+          "failure_rate": 0.9966666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9966666666666667,
+              "failure_rate_among_ACCEPT": 0.9966666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|resample085": {
+          "detector": {
+            "mean_3px": 0.9511111111111111,
+            "worst_seed_3px": 0.9133333333333333,
+            "FP_per_image": 0.08666666666666667,
+            "FN": 14.666666666666666,
+            "P90": 2.360396337931018,
+            "P95": 2.721093052061864,
+            "pFROC3": 0.7681944444444445
+          },
+          "failure_rate": 0.14333333333333334,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.14333333333333334,
+              "failure_rate_among_ACCEPT": 0.14333333333333334,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.4633333333333334,
+              "REVIEW_rate": 0.5366666666666666,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03666666666666666,
+              "failure_rate_among_ACCEPT": 0.38842105263157894,
+              "failure_capture": 0.5422222222222222,
+              "false_REVIEW": 0.537878787878788
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|resample085": {
+          "detector": {
+            "mean_3px": 0.4222222222222222,
+            "worst_seed_3px": 0.14,
+            "FP_per_image": 0.02666666666666667,
+            "FN": 173.33333333333334,
+            "P90": 2.2005207630777512,
+            "P95": 2.552166695558054,
+            "pFROC3": 0.7079166666666667
+          },
+          "failure_rate": 0.84,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.84,
+              "failure_rate_among_ACCEPT": 0.84,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.043333333333333335,
+              "REVIEW_rate": 0.9566666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03666666666666667,
+              "failure_rate_among_ACCEPT": 0.875,
+              "failure_capture": 0.9485507246376811,
+              "false_REVIEW": 0.975
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|resample07": {
+          "detector": {
+            "mean_3px": 0.05111111111111111,
+            "worst_seed_3px": 0.023333333333333334,
+            "FP_per_image": 0.02666666666666667,
+            "FN": 284.6666666666667,
+            "P90": 3.1896224835874123,
+            "P95": 3.5169323385263005,
+            "pFROC3": 0.17902777777777776
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "rule|resample07": {
+          "detector": {
+            "mean_3px": 0.91,
+            "worst_seed_3px": 0.8333333333333334,
+            "FP_per_image": 0.12666666666666668,
+            "FN": 27.0,
+            "P90": 2.4225629265856026,
+            "P95": 2.910414338721947,
+            "pFROC3": 0.7294444444444445
+          },
+          "failure_rate": 0.25,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.25,
+              "failure_rate_among_ACCEPT": 0.25,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.3433333333333333,
+              "REVIEW_rate": 0.6566666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03,
+              "failure_rate_among_ACCEPT": 0.15796703296703296,
+              "failure_capture": 0.7045454545454546,
+              "false_REVIEW": 0.6535674470457079
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|resample07": {
+          "detector": {
+            "mean_3px": 0.24555555555555553,
+            "worst_seed_3px": 0.016666666666666666,
+            "FP_per_image": 0.0033333333333333335,
+            "FN": 226.33333333333334,
+            "P90": 1.9546682378871327,
+            "P95": 2.1139169589560596,
+            "pFROC3": 0.7220833333333334
+          },
+          "failure_rate": 0.9666666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9666666666666667,
+              "failure_rate_among_ACCEPT": 0.9666666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.016666666666666666,
+              "REVIEW_rate": 0.9833333333333334,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.016666666666666666,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9822222222222222,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|noise2": {
+          "detector": {
+            "mean_3px": 0.12444444444444443,
+            "worst_seed_3px": 0.016666666666666666,
+            "FP_per_image": 0.12,
+            "FN": 262.6666666666667,
+            "P90": 3.3954462090593203,
+            "P95": 3.807577231004166,
+            "pFROC3": 0.13930555555555557
+          },
+          "failure_rate": 0.9899999999999999,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9899999999999999,
+              "failure_rate_among_ACCEPT": 0.9899999999999999,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0033333333333333335,
+              "REVIEW_rate": 0.9966666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0033333333333333335,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9966666666666667,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|noise2": {
+          "detector": {
+            "mean_3px": 0.9855555555555555,
+            "worst_seed_3px": 0.9833333333333333,
+            "FP_per_image": 0.03333333333333333,
+            "FN": 4.333333333333333,
+            "P90": 2.094150641974981,
+            "P95": 2.417336491156863,
+            "pFROC3": 0.8302777777777778
+          },
+          "failure_rate": 0.043333333333333335,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.043333333333333335,
+              "failure_rate_among_ACCEPT": 0.043333333333333335,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.45333333333333337,
+              "REVIEW_rate": 0.5466666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.02666666666666667,
+              "failure_rate_among_ACCEPT": 0.110989010989011,
+              "failure_capture": 0.39999999999999997,
+              "false_REVIEW": 0.5542397660818713
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|noise2": {
+          "detector": {
+            "mean_3px": 0.9533333333333333,
+            "worst_seed_3px": 0.9333333333333333,
+            "FP_per_image": 0.03666666666666667,
+            "FN": 14.0,
+            "P90": 2.083709169752016,
+            "P95": 2.458529871979741,
+            "pFROC3": 0.7968055555555557
+          },
+          "failure_rate": 0.13333333333333333,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.13333333333333333,
+              "failure_rate_among_ACCEPT": 0.13333333333333333,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.26,
+              "REVIEW_rate": 0.7400000000000001,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.023333333333333334,
+              "failure_rate_among_ACCEPT": 0.12121212121212122,
+              "failure_capture": 0.7142857142857143,
+              "false_REVIEW": 0.7426023172459782
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.16,
+              "FULL_rate": 0.84,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|noise4": {
+          "detector": {
+            "mean_3px": 0.06888888888888889,
+            "worst_seed_3px": 0.0033333333333333335,
+            "FP_per_image": 0.07666666666666667,
+            "FN": 279.3333333333333,
+            "P90": 3.1144799126011464,
+            "P95": 3.5178623779419027,
+            "pFROC3": 0.1013888888888889
+          },
+          "failure_rate": 0.9933333333333333,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9933333333333333,
+              "failure_rate_among_ACCEPT": 0.9933333333333333,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|noise4": {
+          "detector": {
+            "mean_3px": 0.9266666666666667,
+            "worst_seed_3px": 0.83,
+            "FP_per_image": 0.03,
+            "FN": 22.0,
+            "P90": 2.2006796751730495,
+            "P95": 2.528573239243359,
+            "pFROC3": 0.8540277777777779
+          },
+          "failure_rate": 0.18000000000000002,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.18000000000000002,
+              "failure_rate_among_ACCEPT": 0.18000000000000002,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.049999999999999996,
+              "REVIEW_rate": 0.9500000000000001,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.01,
+              "failure_rate_among_ACCEPT": 0.17037037037037037,
+              "failure_capture": 0.9495726495726496,
+              "false_REVIEW": 0.950468155817595
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|noise4": {
+          "detector": {
+            "mean_3px": 0.8522222222222222,
+            "worst_seed_3px": 0.8066666666666666,
+            "FP_per_image": 0.016666666666666666,
+            "FN": 44.333333333333336,
+            "P90": 2.180553683393271,
+            "P95": 2.4925985549030347,
+            "pFROC3": 0.8229166666666666
+          },
+          "failure_rate": 0.3866666666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.3866666666666667,
+              "failure_rate_among_ACCEPT": 0.3866666666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.05000000000000001,
+              "REVIEW_rate": 0.9499999999999998,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.016666666666666666,
+              "failure_rate_among_ACCEPT": 0.4,
+              "failure_capture": 0.9511904761904763,
+              "false_REVIEW": 0.9518518518518518
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|composition": {
+          "detector": {
+            "mean_3px": 0.0,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.0,
+            "FN": 300.0,
+            "P90": null,
+            "P95": null,
+            "pFROC3": 0.0002777777777777778
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "rule|composition": {
+          "detector": {
+            "mean_3px": 0.0,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.0,
+            "FN": 300.0,
+            "P90": null,
+            "P95": null,
+            "pFROC3": 0.0016666666666666668
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "over|composition": {
+          "detector": {
+            "mean_3px": 0.0,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.0,
+            "FN": 300.0,
+            "P90": null,
+            "P95": null,
+            "pFROC3": 0.0016666666666666668
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        }
+      },
+      "qualification": {
+        "3호기": {
+          "worst_seed_3px": 0.9833333333333333,
+          "FP_per_image": 0.03666666666666667,
+          "CRC05_coverage": 0.6481481481481481,
+          "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+          "CRC05_realized_risk": 0.0259137715592646,
+          "qualification": "QUALIFIED within envelope (device-conditional)"
+        }
+      },
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "verdict": "SUCCESS"
+    },
+    "DFL-A": {
+      "role": "secondary",
+      "lo": 1.6666666666666667,
+      "conditions": {
+        "under|clean": {
+          "detector": {
+            "mean_3px": 0.3770491803278689,
+            "worst_seed_3px": 0.16989567809239942,
+            "FP_per_image": 1.3541666666666667,
+            "FN": 418.0,
+            "P90": 5.912279678447237,
+            "P95": 6.294193641761265,
+            "pFROC3": 0.1362394436164928
+          },
+          "failure_rate": 0.8392857142857143,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.8392857142857143,
+              "failure_rate_among_ACCEPT": 0.8392857142857143,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.9732142857142857,
+              "REVIEW_rate": 0.026785714285714284,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.8169642857142857,
+              "failure_rate_among_ACCEPT": 0.8394495412844036,
+              "failure_capture": 0.02647783251231527,
+              "false_REVIEW": 0.027777777777777776
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.07589285714285715,
+              "REVIEW_rate": 0.9241071428571429,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.029761904761904764,
+              "failure_rate_among_ACCEPT": 0.7280701754385964,
+              "failure_capture": 0.9605398193760263,
+              "false_REVIEW": 0.7129629629629629
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.07589285714285715,
+              "REVIEW_rate": 0.9241071428571429,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.029761904761904764,
+              "failure_rate_among_ACCEPT": 0.7280701754385964,
+              "failure_capture": 0.9605398193760263,
+              "false_REVIEW": 0.7129629629629629
+            }
+          }
+        },
+        "rule|clean": {
+          "detector": {
+            "mean_3px": 0.9975161450571286,
+            "worst_seed_3px": 0.9970193740685543,
+            "FP_per_image": 0.011904761904761904,
+            "FN": 1.6666666666666667,
+            "P90": 1.9523972424174156,
+            "P95": 2.1685357848994733,
+            "pFROC3": 0.9462245404868356
+          },
+          "failure_rate": 0.011904761904761904,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.011904761904761904,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.9732142857142857,
+              "REVIEW_rate": 0.026785714285714284,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.012232415902140673,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.027108556520321226
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.8958333333333334,
+              "REVIEW_rate": 0.10416666666666667,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.013503104519545612,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.10553992906934083
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.8705357142857143,
+              "REVIEW_rate": 0.12946428571428573,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.013896412418501139,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.13114018996371937
+            }
+          }
+        },
+        "over|clean": {
+          "detector": {
+            "mean_3px": 0.9865871833084948,
+            "worst_seed_3px": 0.9657228017883756,
+            "FP_per_image": 0.022321428571428572,
+            "FN": 9.0,
+            "P90": 2.0111100955994465,
+            "P95": 2.25811004485711,
+            "pFROC3": 0.898472429210134
+          },
+          "failure_rate": 0.044642857142857144,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.044642857142857144,
+              "failure_rate_among_ACCEPT": 0.044642857142857144,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.9732142857142857,
+              "REVIEW_rate": 0.026785714285714284,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0431547619047619,
+              "failure_rate_among_ACCEPT": 0.04434250764525994,
+              "failure_capture": 0.013888888888888888,
+              "false_REVIEW": 0.026434363290128386
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.36904761904761907,
+              "REVIEW_rate": 0.6309523809523809,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.005952380952380952,
+              "failure_rate_among_ACCEPT": 0.015317460317460318,
+              "failure_capture": 0.4666666666666666,
+              "false_REVIEW": 0.6324513176485042
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.3601190476190476,
+              "REVIEW_rate": 0.6398809523809524,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.005952380952380952,
+              "failure_rate_among_ACCEPT": 0.015558503288564639,
+              "failure_capture": 0.4666666666666666,
+              "false_REVIEW": 0.6414472292182839
+            }
+          }
+        },
+        "under|blur04": {
+          "detector": {
+            "mean_3px": 0.35817188276204664,
+            "worst_seed_3px": 0.14903129657228018,
+            "FP_per_image": 1.2961309523809523,
+            "FN": 430.6666666666667,
+            "P90": 5.979137674900513,
+            "P95": 6.311262842209065,
+            "pFROC3": 0.1353700943864878
+          },
+          "failure_rate": 0.8467261904761904,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.8467261904761904,
+              "failure_rate_among_ACCEPT": 0.8467261904761904,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.8839285714285715,
+              "REVIEW_rate": 0.11607142857142856,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.75,
+              "failure_rate_among_ACCEPT": 0.8484848484848485,
+              "failure_capture": 0.11319362455726094,
+              "false_REVIEW": 0.1262135922330097
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.05952380952380953,
+              "REVIEW_rate": 0.9404761904761904,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.025297619047619044,
+              "failure_rate_among_ACCEPT": 0.735632183908046,
+              "failure_capture": 0.9671020267611178,
+              "false_REVIEW": 0.7766990291262136
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.053571428571428575,
+              "REVIEW_rate": 0.9464285714285715,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.023809523809523808,
+              "failure_rate_among_ACCEPT": 0.7333333333333334,
+              "failure_capture": 0.9698568476977568,
+              "false_REVIEW": 0.8058252427184466
+            }
+          }
+        },
+        "rule|blur04": {
+          "detector": {
+            "mean_3px": 0.9975161450571286,
+            "worst_seed_3px": 0.9970193740685543,
+            "FP_per_image": 0.011904761904761904,
+            "FN": 1.6666666666666667,
+            "P90": 1.9465280897202681,
+            "P95": 2.1600046601941467,
+            "pFROC3": 0.945789865871833
+          },
+          "failure_rate": 0.011904761904761904,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.011904761904761904,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.8839285714285715,
+              "REVIEW_rate": 0.11607142857142856,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.01346801346801347,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.11747041158805864
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.8630952380952381,
+              "REVIEW_rate": 0.1369047619047619,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.014041945299063108,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.1386748739689916
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.7648809523809524,
+              "REVIEW_rate": 0.23511904761904764,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.015845665410380218,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.2380661204190616
+            }
+          }
+        },
+        "over|blur04": {
+          "detector": {
+            "mean_3px": 0.983109786388475,
+            "worst_seed_3px": 0.9567809239940388,
+            "FP_per_image": 0.019345238095238096,
+            "FN": 11.333333333333334,
+            "P90": 2.0004546441858087,
+            "P95": 2.236043143572952,
+            "pFROC3": 0.9140586189766519
+          },
+          "failure_rate": 0.05505952380952381,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.05505952380952381,
+              "failure_rate_among_ACCEPT": 0.05505952380952381,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.8839285714285715,
+              "REVIEW_rate": 0.11607142857142856,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0505952380952381,
+              "failure_rate_among_ACCEPT": 0.057239057239057235,
+              "failure_capture": 0.07777777777777778,
+              "false_REVIEW": 0.11832738917995848
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.31398809523809523,
+              "REVIEW_rate": 0.6860119047619048,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.004464285714285714,
+              "failure_rate_among_ACCEPT": 0.014097744360902255,
+              "failure_capture": 0.5555555555555555,
+              "false_REVIEW": 0.6865665385376096
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.2782738095238095,
+              "REVIEW_rate": 0.7217261904761904,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.004464285714285714,
+              "failure_rate_among_ACCEPT": 0.015578161088997003,
+              "failure_capture": 0.5555555555555555,
+              "false_REVIEW": 0.722612396383772
+            }
+          }
+        },
+        "under|blur08": {
+          "detector": {
+            "mean_3px": 0.19324391455538995,
+            "worst_seed_3px": 0.029806259314456036,
+            "FP_per_image": 0.8229166666666666,
+            "FN": 541.3333333333334,
+            "P90": 6.113053963454756,
+            "P95": 6.462880617847483,
+            "pFROC3": 0.11431942374565324
+          },
+          "failure_rate": 0.9583333333333334,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9583333333333334,
+              "failure_rate_among_ACCEPT": 0.9583333333333334,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.007440476190476189,
+              "REVIEW_rate": 0.9925595238095238,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.007440476190476189,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9923469387755103,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|blur08": {
+          "detector": {
+            "mean_3px": 0.9841033283656234,
+            "worst_seed_3px": 0.9791356184798807,
+            "FP_per_image": 0.011904761904761904,
+            "FN": 10.666666666666666,
+            "P90": 2.0076740667677675,
+            "P95": 2.260975173376738,
+            "pFROC3": 0.9398286140089418
+          },
+          "failure_rate": 0.05059523809523809,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.05059523809523809,
+              "failure_rate_among_ACCEPT": 0.05059523809523809,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.16071428571428573,
+              "REVIEW_rate": 0.8392857142857143,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.008928571428571426,
+              "failure_rate_among_ACCEPT": 0.050146627565982406,
+              "failure_capture": 0.8253968253968255,
+              "false_REVIEW": 0.8398427260812582
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|blur08": {
+          "detector": {
+            "mean_3px": 0.6373571783407849,
+            "worst_seed_3px": 0.5216095380029806,
+            "FP_per_image": 0.014880952380952378,
+            "FN": 243.33333333333334,
+            "P90": 1.9987724933989945,
+            "P95": 2.268000772783267,
+            "pFROC3": 0.8710879284649776
+          },
+          "failure_rate": 0.6964285714285715,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.6964285714285715,
+              "failure_rate_among_ACCEPT": 0.6964285714285715,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.04315476190476191,
+              "REVIEW_rate": 0.9568452380952381,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.025297619047619044,
+              "failure_rate_among_ACCEPT": 0.5862068965517241,
+              "failure_capture": 0.9484848484848486,
+              "false_REVIEW": 0.9649122807017544
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|resample085": {
+          "detector": {
+            "mean_3px": 0.2647789369100845,
+            "worst_seed_3px": 0.06855439642324888,
+            "FP_per_image": 1.0476190476190477,
+            "FN": 493.3333333333333,
+            "P90": 6.0298195355656,
+            "P95": 6.418892722344594,
+            "pFROC3": 0.11959761549925486
+          },
+          "failure_rate": 0.9047619047619048,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9047619047619048,
+              "failure_rate_among_ACCEPT": 0.9047619047619048,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.031249999999999997,
+              "REVIEW_rate": 0.96875,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.023809523809523808,
+              "failure_rate_among_ACCEPT": 0.8888888888888888,
+              "failure_capture": 0.9702380952380952,
+              "false_REVIEW": 0.921875
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|resample085": {
+          "detector": {
+            "mean_3px": 0.9940387481371088,
+            "worst_seed_3px": 0.992548435171386,
+            "FP_per_image": 0.013392857142857142,
+            "FN": 4.0,
+            "P90": 1.9881192316672551,
+            "P95": 2.214499636837467,
+            "pFROC3": 0.9347367113760555
+          },
+          "failure_rate": 0.022321428571428572,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.022321428571428572,
+              "failure_rate_among_ACCEPT": 0.022321428571428572,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.45684523809523814,
+              "REVIEW_rate": 0.5431547619047619,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.026238532796296083,
+              "failure_capture": 0.45,
+              "false_REVIEW": 0.5448671076734417
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|resample085": {
+          "detector": {
+            "mean_3px": 0.8335817188276206,
+            "worst_seed_3px": 0.7108792846497765,
+            "FP_per_image": 0.01636904761904762,
+            "FN": 111.66666666666667,
+            "P90": 2.023591921574688,
+            "P95": 2.320718476523538,
+            "pFROC3": 0.9063586686537506
+          },
+          "failure_rate": 0.3854166666666667,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.3854166666666667,
+              "failure_rate_among_ACCEPT": 0.3854166666666667,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.125,
+              "REVIEW_rate": 0.875,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.025297619047619044,
+              "failure_rate_among_ACCEPT": 0.5759493670886076,
+              "failure_capture": 0.859230652733606,
+              "false_REVIEW": 0.8842832469775476
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|resample07": {
+          "detector": {
+            "mean_3px": 0.2051664182811724,
+            "worst_seed_3px": 0.03278688524590164,
+            "FP_per_image": 0.8526785714285713,
+            "FN": 533.3333333333334,
+            "P90": 6.194195078383058,
+            "P95": 6.5271609127592045,
+            "pFROC3": 0.11115250869349229
+          },
+          "failure_rate": 0.9464285714285715,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9464285714285715,
+              "failure_rate_among_ACCEPT": 0.9464285714285715,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.011904761904761904,
+              "REVIEW_rate": 0.9880952380952381,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.9866704660587639,
+              "false_REVIEW": 1.0
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|resample07": {
+          "detector": {
+            "mean_3px": 0.9801291604570294,
+            "worst_seed_3px": 0.9567809239940388,
+            "FP_per_image": 0.014880952380952382,
+            "FN": 13.333333333333334,
+            "P90": 2.033878459943438,
+            "P95": 2.2911901772766554,
+            "pFROC3": 0.8923869846000994
+          },
+          "failure_rate": 0.0625,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0625,
+              "failure_rate_among_ACCEPT": 0.0625,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.21428571428571427,
+              "REVIEW_rate": 0.7857142857142857,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.010416666666666666,
+              "failure_rate_among_ACCEPT": 0.050512742410396994,
+              "failure_capture": 0.7966155810983397,
+              "false_REVIEW": 0.7792703420610397
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|resample07": {
+          "detector": {
+            "mean_3px": 0.6681569796323895,
+            "worst_seed_3px": 0.5409836065573771,
+            "FP_per_image": 0.014880952380952382,
+            "FN": 222.66666666666666,
+            "P90": 2.033894240344425,
+            "P95": 2.3283605122622975,
+            "pFROC3": 0.8628912071535022
+          },
+          "failure_rate": 0.6413690476190476,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.6413690476190476,
+              "failure_rate_among_ACCEPT": 0.6413690476190476,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.06101190476190476,
+              "REVIEW_rate": 0.9389880952380952,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.022321428571428572,
+              "failure_rate_among_ACCEPT": 0.6666666666666666,
+              "failure_capture": 0.949235547061634,
+              "false_REVIEW": 0.9343434343434343
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|noise2": {
+          "detector": {
+            "mean_3px": 0.3283656234475907,
+            "worst_seed_3px": 0.16989567809239942,
+            "FP_per_image": 1.1919642857142856,
+            "FN": 450.6666666666667,
+            "P90": 5.976765732119548,
+            "P95": 6.420468229284148,
+            "pFROC3": 0.12586934923000498
+          },
+          "failure_rate": 0.8735119047619048,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.8735119047619048,
+              "failure_rate_among_ACCEPT": 0.8735119047619048,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.052083333333333336,
+              "REVIEW_rate": 0.9479166666666666,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.03273809523809523,
+              "failure_rate_among_ACCEPT": 0.8194444444444443,
+              "failure_capture": 0.9572520554984584,
+              "false_REVIEW": 0.8470588235294118
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|noise2": {
+          "detector": {
+            "mean_3px": 0.9975161450571287,
+            "worst_seed_3px": 0.9955290611028316,
+            "FP_per_image": 0.011904761904761904,
+            "FN": 1.6666666666666667,
+            "P90": 1.9866235737339137,
+            "P95": 2.219694430407189,
+            "pFROC3": 0.9012046696472926
+          },
+          "failure_rate": 0.011904761904761904,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.011904761904761904,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.7782738095238094,
+              "REVIEW_rate": 0.22172619047619047,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.010416666666666666,
+              "failure_rate_among_ACCEPT": 0.013993239295095486,
+              "failure_capture": 0.08333333333333333,
+              "false_REVIEW": 0.22282282282282284
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|noise2": {
+          "detector": {
+            "mean_3px": 0.9756582215598609,
+            "worst_seed_3px": 0.9329359165424739,
+            "FP_per_image": 0.022321428571428572,
+            "FN": 16.333333333333332,
+            "P90": 2.036607670518896,
+            "P95": 2.2778841060448554,
+            "pFROC3": 0.8964232488822653
+          },
+          "failure_rate": 0.07738095238095238,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.07738095238095238,
+              "failure_rate_among_ACCEPT": 0.07738095238095238,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.40327380952380953,
+              "REVIEW_rate": 0.5967261904761905,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.005952380952380952,
+              "failure_rate_among_ACCEPT": 0.02697111631537861,
+              "failure_capture": 0.4666666666666666,
+              "false_REVIEW": 0.5993133621366313
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.07589285714285714,
+              "FULL_rate": 0.9241071428571429,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|noise4": {
+          "detector": {
+            "mean_3px": 0.26328862394436164,
+            "worst_seed_3px": 0.10283159463487332,
+            "FP_per_image": 0.9613095238095237,
+            "FN": 494.3333333333333,
+            "P90": 5.801119789519903,
+            "P95": 6.299509798742605,
+            "pFROC3": 0.12052906110283158
+          },
+          "failure_rate": 0.9047619047619048,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.9047619047619048,
+              "failure_rate_among_ACCEPT": 0.9047619047619048,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.026785714285714284,
+              "REVIEW_rate": 0.9732142857142857,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.019345238095238092,
+              "failure_rate_among_ACCEPT": 0.8148148148148149,
+              "failure_capture": 0.9782738095238095,
+              "false_REVIEW": 0.921875
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "rule|noise4": {
+          "detector": {
+            "mean_3px": 0.9975161450571287,
+            "worst_seed_3px": 0.9955290611028316,
+            "FP_per_image": 0.013392857142857142,
+            "FN": 1.6666666666666667,
+            "P90": 1.9574172409405983,
+            "P95": 2.190437954775597,
+            "pFROC3": 0.9290238450074515
+          },
+          "failure_rate": 0.013392857142857142,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.013392857142857142,
+              "failure_rate_among_ACCEPT": 0.013392857142857142,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.8735119047619047,
+              "REVIEW_rate": 0.12648809523809523,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.011904761904761904,
+              "failure_rate_among_ACCEPT": 0.013561919172977832,
+              "failure_capture": 0.1111111111111111,
+              "false_REVIEW": 0.1264465617406794
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "over|noise4": {
+          "detector": {
+            "mean_3px": 0.9031296572280177,
+            "worst_seed_3px": 0.8405365126676602,
+            "FP_per_image": 0.03273809523809524,
+            "FN": 65.0,
+            "P90": 2.084606001638582,
+            "P95": 2.301445667145663,
+            "pFROC3": 0.8618355688027819
+          },
+          "failure_rate": 0.24404761904761904,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.24404761904761904,
+              "failure_rate_among_ACCEPT": 0.24404761904761904,
+              "failure_capture": 0.0,
+              "false_REVIEW": 0.0
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.2351190476190476,
+              "REVIEW_rate": 0.7648809523809524,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.007440476190476189,
+              "failure_rate_among_ACCEPT": 0.4466966966966967,
+              "failure_capture": 0.9163975941753719,
+              "false_REVIEW": 0.7625570776255707
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": 1.0
+            }
+          }
+        },
+        "under|composition": {
+          "detector": {
+            "mean_3px": 0.0,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.0,
+            "FN": 671.0,
+            "P90": null,
+            "P95": null,
+            "pFROC3": 0.005526577247888724
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "rule|composition": {
+          "detector": {
+            "mean_3px": 0.0004967709885742673,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.011904761904761904,
+            "FN": 670.6666666666666,
+            "P90": 2.5169238030904597,
+            "P95": 2.5169238030904597,
+            "pFROC3": 0.025707898658718333
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        },
+        "over|composition": {
+          "detector": {
+            "mean_3px": 0.0,
+            "worst_seed_3px": 0.0,
+            "FP_per_image": 0.026785714285714288,
+            "FN": 671.0,
+            "P90": null,
+            "P95": null,
+            "pFROC3": 0.0008072528564331843
+          },
+          "failure_rate": 1.0,
+          "decision": {
+            "detector_only": {
+              "ACCEPT_rate": 1.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 1.0,
+              "failure_rate_among_ACCEPT": 1.0,
+              "failure_capture": 0.0,
+              "false_REVIEW": null
+            },
+            "gate_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "crc_only": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 1.0,
+              "FULL_rate": 0.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            },
+            "integrated": {
+              "ACCEPT_rate": 0.0,
+              "REVIEW_rate": 0.0,
+              "FULL_rate": 1.0,
+              "unsafe_ACCEPT_joint": 0.0,
+              "failure_rate_among_ACCEPT": null,
+              "failure_capture": 1.0,
+              "false_REVIEW": null
+            }
+          }
+        }
+      },
+      "qualification": {
+        "1호기": {
+          "worst_seed_3px": 0.9973118279569892,
+          "FP_per_image": 0.008064516129032258,
+          "CRC05_coverage": 0.9827586206896551,
+          "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+          "CRC05_realized_risk": 0.007891894099784328,
+          "qualification": "QUALIFIED within envelope (device-conditional)"
+        },
+        "2호기": {
+          "worst_seed_3px": 0.9966555183946488,
+          "FP_per_image": 0.016666666666666666,
+          "CRC05_coverage": 0.9827586206896551,
+          "CRC05_status": "QUALIFIED_DEVICE_CONDITIONAL",
+          "CRC05_realized_risk": 0.013031798245614033,
+          "qualification": "QUALIFIED within envelope (device-conditional)"
+        }
+      }
+    }
+  },
+  "verdict": "SUCCESS"
+}

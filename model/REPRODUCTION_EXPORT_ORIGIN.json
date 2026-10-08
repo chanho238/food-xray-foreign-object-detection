@@ -1,0 +1,5 @@
+{
+  "original_zip_sha256": "f77cb48f2a83065d742d59236cbd27ffbd222be87353a8a8318f2b9ba72305d5",
+  "scope": "new orchestration only; original runtime/model/policy/calibration untouched",
+  "previous_entrypoint": "docs/reproduction_previous/run_all.py"
+}

@@ -1,0 +1,122 @@
+{
+ "dfl/dfl_src12/s17": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 14.828125,
+  "submitted_trained": "2026-09-28T20:53:16",
+  "fresh_trained": "2026-10-06T22:02:08",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "dfl/dfl_src12/s29": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 7.7490234375,
+  "submitted_trained": "2026-09-28T22:51:37",
+  "fresh_trained": "2026-10-06T22:09:09",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "dfl/dfl_src12/s43": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 14.53125,
+  "submitted_trained": "2026-09-28T23:22:51",
+  "fresh_trained": "2026-10-06T22:16:07",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "dfl/dfl_src3_2/s17": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 6.046875,
+  "submitted_trained": "2026-09-28T20:45:28",
+  "fresh_trained": "2026-10-06T22:19:59",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "dfl/dfl_src3_2/s29": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 6.72265625,
+  "submitted_trained": "2026-09-28T22:36:31",
+  "fresh_trained": "2026-10-06T22:23:54",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "dfl/dfl_src3_2/s43": {
+  "tensors_bit_identical": false,
+  "max_abs_diff": 12.52734375,
+  "submitted_trained": "2026-09-28T23:11:40",
+  "fresh_trained": "2026-10-06T22:27:48",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src12/s17": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:13:16",
+  "fresh_trained": "2026-10-06T22:34:46",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src12/s29": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:21:03",
+  "fresh_trained": "2026-10-06T22:41:41",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src12/s43": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:28:56",
+  "fresh_trained": "2026-10-06T22:48:36",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src3_2/s17": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:33:20",
+  "fresh_trained": "2026-10-06T22:52:27",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src3_2/s29": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:37:43",
+  "fresh_trained": "2026-10-06T22:56:20",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ },
+ "v3only/dfl_src3_2/s43": {
+  "tensors_bit_identical": true,
+  "max_abs_diff": 0.0,
+  "submitted_trained": "2026-10-05T23:42:06",
+  "fresh_trained": "2026-10-06T23:00:13",
+  "ultralytics": [
+   "8.4.157",
+   "8.4.157"
+  ]
+ }
+}

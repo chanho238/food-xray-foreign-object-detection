@@ -1,0 +1,49 @@
+{
+ "status": "PASS",
+ "checked": {
+  "dfl_src12_s17": {
+   "train_images": 256,
+   "held_images": 100,
+   "args_equal_keys": 28,
+   "sha256": "8107937abe8abfa9",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_f1/weights/last.pt"
+  },
+  "dfl_src12_s29": {
+   "train_images": 256,
+   "held_images": 100,
+   "args_equal_keys": 28,
+   "sha256": "32cc8cc465824f7a",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_s29_f1/weights/last.pt"
+  },
+  "dfl_src12_s43": {
+   "train_images": 256,
+   "held_images": 100,
+   "args_equal_keys": 28,
+   "sha256": "1acf9f23130078db",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_s43_f1/weights/last.pt"
+  },
+  "dfl_src3_2_s17": {
+   "train_images": 132,
+   "held_images": 224,
+   "args_equal_keys": 28,
+   "sha256": "c84460ee07456624",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_f0/weights/last.pt"
+  },
+  "dfl_src3_2_s29": {
+   "train_images": 132,
+   "held_images": 224,
+   "args_equal_keys": 28,
+   "sha256": "95bb5fc615b85b24",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_s29_f0/weights/last.pt"
+  },
+  "dfl_src3_2_s43": {
+   "train_images": 132,
+   "held_images": 224,
+   "args_equal_keys": 28,
+   "sha256": "e4dbf19824460cf0",
+   "source_run": "4번 분석 모델/outputs/validation/runs/t2/dfl_orig_s43_f0/weights/last.pt"
+  }
+ },
+ "training_images_pixel_and_label_checked": 356,
+ "note": "학습 목록·학습 인자(ultralytics args.yaml)·초기값·모델 구성·분할·학습 영상 픽셀 해시·학습 라벨이 제출 가중치의 학습 기록과 일치. 재학습은 하지 않음."
+}

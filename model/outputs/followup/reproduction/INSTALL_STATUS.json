@@ -1,0 +1,11 @@
+{
+ "time": "2026-10-06T03:35:25.717785+09:00",
+ "exit_code": 0,
+ "requirements_sha256": "d658c839d9d0aa75906ec48b0542b5d0e380e7baa89ea3bd9651c69022ace105",
+ "system_site_packages": false,
+ "PYTHONPATH_removed": true,
+ "status": "INSTALLED_NOT_YET_REPRODUCED",
+ "environment": "outputs/followup/reproduction/fresh_venv",
+ "host_site_packages_used": false,
+ "pip_bootstrap": "official bundled wheel; installer-only ordinary-mkdir temporary directory workaround"
+}

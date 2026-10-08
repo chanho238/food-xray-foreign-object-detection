@@ -1,0 +1,9 @@
+{
+ "time": "2026-10-06T11:46:12.131194+09:00",
+ "pipeline_signature": "63f7be983b9666d98ea104a05740d2bc9f3e0df85c0ded3f1060b4d68ffb4270",
+ "evaluation79_GT_reads": 0,
+ "formal_qualification": "UNQUALIFIED",
+ "status": "COMPLETED_INTERNAL_RESEARCH_AND_REPRODUCTION",
+ "submission_zip_created": false,
+ "resumed_by": "complete_resume.py (RESUME_AMENDMENT_02) + allowlist_final.py (RESUME_AMENDMENT_03)"
+}

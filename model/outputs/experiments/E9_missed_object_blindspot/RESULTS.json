@@ -1,0 +1,459 @@
+{
+ "prereg": "docs/PREREG_E9_MISSED_OBJECT_BLINDSPOT.md (2026-10-06 01:49 KST)",
+ "exploratory": true,
+ "adopted": false,
+ "profiles": {
+  "dfl_src12": {
+   "clean": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 237,
+      "accepted_failures": 9,
+      "FN_risk_mean": 0.03,
+      "FP_risk_mean": 0.03
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 0,
+      "images": 11,
+      "rate": 0.0
+     },
+     "ok": {
+      "flagged": 0,
+      "images": 289,
+      "rate": 0.0
+     }
+    }
+   },
+   "R2f_free_M1": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 220,
+      "accepted_failures": 17,
+      "FN_risk_mean": 0.05666666666666667,
+      "FP_risk_mean": 0.03333333333333333
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 8,
+      "images": 19,
+      "rate": 0.42105263157894735
+     },
+     "ok": {
+      "flagged": 10,
+      "images": 281,
+      "rate": 0.03558718861209965
+     }
+    }
+   },
+   "R2f_free_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 179,
+      "accepted_failures": 110,
+      "FN_risk_mean": 0.3666666666666667,
+      "FP_risk_mean": 0.023333333333333334
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 78,
+      "images": 137,
+      "rate": 0.5693430656934306
+     },
+     "ok": {
+      "flagged": 78,
+      "images": 163,
+      "rate": 0.4785276073619632
+     }
+    }
+   },
+   "R2a_move_M1_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 210,
+      "accepted_failures": 6,
+      "FN_risk_mean": 0.02,
+      "FP_risk_mean": 0.016666666666666666
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 2,
+      "images": 10,
+      "rate": 0.2
+     },
+     "ok": {
+      "flagged": 4,
+      "images": 290,
+      "rate": 0.013793103448275862
+     }
+    }
+   },
+   "R2a_move_M2_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 162,
+      "accepted_failures": 114,
+      "FN_risk_mean": 0.37999999999999995,
+      "FP_risk_mean": 0.013333333333333334
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 74,
+      "images": 144,
+      "rate": 0.5138888888888888
+     },
+     "ok": {
+      "flagged": 67,
+      "images": 156,
+      "rate": 0.42948717948717946
+     }
+    }
+   },
+   "R2a_same_M2_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 181,
+      "accepted_failures": 7,
+      "FN_risk_mean": 0.023333333333333334,
+      "FP_risk_mean": 0.023333333333333334
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 1,
+      "images": 18,
+      "rate": 0.05555555555555555
+     },
+     "ok": {
+      "flagged": 2,
+      "images": 282,
+      "rate": 0.0070921985815602835
+     }
+    }
+   },
+   "R2c_context_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 173,
+      "accepted_failures": 97,
+      "FN_risk_mean": 0.32333333333333336,
+      "FP_risk_mean": 0.013333333333333334
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 95,
+      "images": 124,
+      "rate": 0.7661290322580645
+     },
+     "ok": {
+      "flagged": 76,
+      "images": 176,
+      "rate": 0.4318181818181818
+     }
+    }
+   },
+   "R2g_mark_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 0,
+      "accepted_failures": 0,
+      "FN_risk_mean": 0.0,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 168,
+      "accepted_failures": 80,
+      "FN_risk_mean": 0.26666666666666666,
+      "FP_risk_mean": 0.023333333333333334
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 62,
+      "images": 99,
+      "rate": 0.6262626262626263
+     },
+     "ok": {
+      "flagged": 73,
+      "images": 201,
+      "rate": 0.36318407960199006
+     }
+    }
+   }
+  },
+  "dfl_src3_2": {
+   "clean": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 143,
+      "accepted_failures": 3,
+      "FN_risk_mean": 0.004464285714285714,
+      "FP_risk_mean": 0.004464285714285714
+     },
+     "P-IND-deployment-grade": {
+      "accept": 571,
+      "accepted_failures": 8,
+      "FN_risk_mean": 0.007440476190476189,
+      "FP_risk_mean": 0.011904761904761904
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 0,
+      "images": 8,
+      "rate": 0.0
+     },
+     "ok": {
+      "flagged": 0,
+      "images": 664,
+      "rate": 0.0
+     }
+    }
+   },
+   "R2f_free_M1": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 144,
+      "accepted_failures": 5,
+      "FN_risk_mean": 0.007440476190476189,
+      "FP_risk_mean": 0.004464285714285714
+     },
+     "P-IND-deployment-grade": {
+      "accept": 545,
+      "accepted_failures": 10,
+      "FN_risk_mean": 0.010416666666666666,
+      "FP_risk_mean": 0.011904761904761904
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 2,
+      "images": 10,
+      "rate": 0.2
+     },
+     "ok": {
+      "flagged": 4,
+      "images": 662,
+      "rate": 0.006042296072507553
+     }
+    }
+   },
+   "R2f_free_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 144,
+      "accepted_failures": 69,
+      "FN_risk_mean": 0.10267857142857144,
+      "FP_risk_mean": 0.004464285714285714
+     },
+     "P-IND-deployment-grade": {
+      "accept": 467,
+      "accepted_failures": 161,
+      "FN_risk_mean": 0.23660714285714288,
+      "FP_risk_mean": 0.013392857142857142
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 99,
+      "images": 194,
+      "rate": 0.5103092783505154
+     },
+     "ok": {
+      "flagged": 120,
+      "images": 478,
+      "rate": 0.2510460251046025
+     }
+    }
+   },
+   "R2a_move_M1_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 147,
+      "accepted_failures": 2,
+      "FN_risk_mean": 0.002976190476190476,
+      "FP_risk_mean": 0.002976190476190476
+     },
+     "P-IND-deployment-grade": {
+      "accept": 547,
+      "accepted_failures": 7,
+      "FN_risk_mean": 0.005952380952380952,
+      "FP_risk_mean": 0.010416666666666666
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 0,
+      "images": 8,
+      "rate": 0.0
+     },
+     "ok": {
+      "flagged": 0,
+      "images": 664,
+      "rate": 0.0
+     }
+    }
+   },
+   "R2a_move_M2_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 104,
+      "accepted_failures": 37,
+      "FN_risk_mean": 0.05505952380952381,
+      "FP_risk_mean": 0.002976190476190476
+     },
+     "P-IND-deployment-grade": {
+      "accept": 366,
+      "accepted_failures": 125,
+      "FN_risk_mean": 0.18452380952380953,
+      "FP_risk_mean": 0.013392857142857142
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 144,
+      "images": 163,
+      "rate": 0.8834355828220859
+     },
+     "ok": {
+      "flagged": 204,
+      "images": 509,
+      "rate": 0.40078585461689586
+     }
+    }
+   },
+   "R2a_same_M2_0": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 134,
+      "accepted_failures": 3,
+      "FN_risk_mean": 0.004464285714285714,
+      "FP_risk_mean": 0.004464285714285714
+     },
+     "P-IND-deployment-grade": {
+      "accept": 496,
+      "accepted_failures": 11,
+      "FN_risk_mean": 0.011904761904761904,
+      "FP_risk_mean": 0.014880952380952378
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 1,
+      "images": 15,
+      "rate": 0.06666666666666667
+     },
+     "ok": {
+      "flagged": 2,
+      "images": 657,
+      "rate": 0.0030441400304414
+     }
+    }
+   },
+   "R2c_context_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 127,
+      "accepted_failures": 25,
+      "FN_risk_mean": 0.03720238095238095,
+      "FP_risk_mean": 0.0
+     },
+     "P-IND-deployment-grade": {
+      "accept": 455,
+      "accepted_failures": 94,
+      "FN_risk_mean": 0.13690476190476192,
+      "FP_risk_mean": 0.017857142857142856
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 107,
+      "images": 123,
+      "rate": 0.8699186991869918
+     },
+     "ok": {
+      "flagged": 169,
+      "images": 549,
+      "rate": 0.30783242258652094
+     }
+    }
+   },
+   "R2g_mark_M2": {
+    "decisions": {
+     "P-IND-strict": {
+      "accept": 132,
+      "accepted_failures": 51,
+      "FN_risk_mean": 0.07589285714285714,
+      "FP_risk_mean": 0.007440476190476189
+     },
+     "P-IND-deployment-grade": {
+      "accept": 468,
+      "accepted_failures": 126,
+      "FN_risk_mean": 0.18154761904761904,
+      "FP_risk_mean": 0.020833333333333332
+     }
+    },
+    "C3_flag": {
+     "fail": {
+      "flagged": 79,
+      "images": 167,
+      "rate": 0.47305389221556887
+     },
+     "ok": {
+      "flagged": 95,
+      "images": 505,
+      "rate": 0.18811881188118812
+     }
+    }
+   }
+  }
+ }
+}

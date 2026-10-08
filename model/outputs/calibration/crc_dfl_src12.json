@@ -1,0 +1,190 @@
+{
+ "version": "XGD-1.1.0-dfl_src12",
+ "created": "2026-10-06T01:05:19.452491+09:00",
+ "profile": "dfl_src12",
+ "scale_range": {
+  "min_ratio": 2.727272727272727,
+  "max_ratio": 2.891566265060241,
+  "n_training_images": 256
+ },
+ "calibration_policy": "labeled device images not used to train the profile; trust at the X8 scale; alpha 0.05",
+ "risk_definitions": {
+  "crc": "expected joint risk P(ACCEPT and failure); denominator = all images; valid under exchangeability",
+  "ltt": "P(failure | ACCEPT) <= alpha with probability >= 1 - delta; valid only if calibration and operation images are exchangeable",
+  "operating_grade": "empirical reporting grade (fixed 2026-10-04 rule); not a probability guarantee"
+ },
+ "devices": {
+  "3호기": {
+   "N": 100,
+   "level": "STABLE",
+   "grade": "QUALIFIED",
+   "qualification": "QUALIFIED within envelope (device-conditional)",
+   "worst_seed_3px": 0.9833333333333333,
+   "FP_per_image": 0.03666666666666667,
+   "seeds": {
+    "17": {
+     "N": 100,
+     "lambda": 0.48867182930310565,
+     "bound": 0.0297029702970297,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.01649164171850197,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.9629629629629629,
+        "mean_realized_risk": 0.01649164171850197,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9807692307692307,
+        "mean_realized_risk": 0.020896248865462264,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": 0.036273209549071615,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "ESTABLISHED (lambda 0.489)"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "ESTABLISHED (lambda 0.489)"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "8107937abe8abfa9c748106dcd9c139ffaa810b4c76815549679e8096573d39a",
+     "compatibility": "1c6648f4f093ea74",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "29": {
+     "N": 100,
+     "lambda": 0.5680331190427145,
+     "bound": 0.04950495049504951,
+     "coverage_in_calibration": 1.0,
+     "estimated_risk": 0.02366145986835642,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.6481481481481481,
+        "mean_realized_risk": 0.02366145986835642,
+        "violation_rate": 0.22,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.9807692307692307,
+        "mean_realized_risk": 0.037926916285776005,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "NOT_ESTABLISHED"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "NOT_ESTABLISHED"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "32cc8cc465824f7aab10e1c58fca402abf3749a916e9e8b51ab50c9dbf2c92e3",
+     "compatibility": "9770767dfea9c931",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    },
+    "43": {
+     "N": 100,
+     "lambda": 0.5155029992262522,
+     "bound": 0.04950495049504951,
+     "coverage_in_calibration": 0.99,
+     "estimated_risk": 0.037588213090935414,
+     "crc_split_assessment": {
+      "0.05": {
+       "CRC": {
+        "median_coverage": 0.5185185185185185,
+        "mean_realized_risk": 0.037588213090935414,
+        "violation_rate": 0.29,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": null,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "0.1": {
+       "CRC": {
+        "median_coverage": 0.95,
+        "mean_realized_risk": 0.0502320370376676,
+        "violation_rate": 0.0,
+        "status": "QUALIFIED_DEVICE_CONDITIONAL"
+       },
+       "LTT": {
+        "median_coverage": 0.0,
+        "mean_realized_risk": 0.09803921568627452,
+        "violation_rate": 0.0,
+        "status": "FULL_REINSPECTION"
+       }
+      },
+      "distinct_halves": 10
+     },
+     "ltt": {
+      "alpha_0.05": "NOT_ESTABLISHED",
+      "alpha_0.1": "NOT_ESTABLISHED"
+     },
+     "probability_guarantee": {
+      "ltt_test": {
+       "alpha_0.05": "NOT_ESTABLISHED",
+       "alpha_0.1": "NOT_ESTABLISHED"
+      },
+      "preconditions_verified": false,
+      "claim": "none (exchangeability of calibration and operation images is not established)"
+     },
+     "checkpoint_sha256": "1acf9f23130078db494dbbefb085e44c002c83723a5ff3dbb5a6e68647aeb2f2",
+     "compatibility": "bf5ddbfc6b02c434",
+     "grade": "QUALIFIED",
+     "qualification": "QUALIFIED within envelope (device-conditional)"
+    }
+   }
+  }
+ }
+}

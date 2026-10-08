@@ -1,0 +1,236 @@
+{
+ "purpose": "blind submission export of XGD-1.2.0: absolute training paths inside 12 checkpoint pickles replaced by package-relative paths",
+ "weights": [
+  {
+   "path": "weights/dfl_src12_s17.pt",
+   "sha256_before": "f2eb336adeef2bcf2b845cf4f53e0663a87ef99beafa52150dd6792c8a18a7b5",
+   "sha256_after": "8107937abe8abfa9c748106dcd9c139ffaa810b4c76815549679e8096573d39a",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "weights/dfl_src12_s29.pt",
+   "sha256_before": "456442e7833beff51dcc808ff6c077b4d0a2f281120410fe64b364472d73aa6a",
+   "sha256_after": "32cc8cc465824f7aab10e1c58fca402abf3749a916e9e8b51ab50c9dbf2c92e3",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "weights/dfl_src12_s43.pt",
+   "sha256_before": "b85a3390770844e67c257aa350f7c4625f8fcecd0f6fda849b646d97e0ff82a2",
+   "sha256_after": "1acf9f23130078db494dbbefb085e44c002c83723a5ff3dbb5a6e68647aeb2f2",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "weights/dfl_src3_2_s17.pt",
+   "sha256_before": "523b1cd0c45f9d7c51e2cdcddd7c885f3044b737c047d480a06078910c4398ee",
+   "sha256_after": "c84460ee07456624893e617e1fc5ee0c4d7f63de86e48cd04e884f078a57c427",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "weights/dfl_src3_2_s29.pt",
+   "sha256_before": "3bf19cd6c8ae110648c4bd317fc6fc0a40b384acea8c342343ea4625fa94ecd5",
+   "sha256_after": "95bb5fc615b85b245b56d0ca0e75ef139001c168cab7b9795e942eab7491469f",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "weights/dfl_src3_2_s43.pt",
+   "sha256_before": "b13632a10d72f05eaade17f443838fc9489bcd0b3c03c4ea231131f37f84c4cc",
+   "sha256_after": "e4dbf19824460cf0ca5eaba1519cc03e56555cadbf5c2faad7da479d64a1aac6",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src12_s17/weights/last.pt",
+   "sha256_before": "1b4dbdc39f5e0dcf7c4c181ace33f0a4e98ca1f50032f0ad0c89fa98a7c6818e",
+   "sha256_after": "f5ab4871b44f07caa86f636238799ea669a4837f85c4bc446c238b2ce7bfe8a7",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src12_s29/weights/last.pt",
+   "sha256_before": "a208118ff66ffaf315b4185ce959f97b46551fe769d59a2a1ec1cdea6511671d",
+   "sha256_after": "3ed875bd99ee5ff6f1bce47f07331910cced3bb3a1b79f5a46e70f9b179dcb5c",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src12_s43/weights/last.pt",
+   "sha256_before": "f37ff9bddd34b15904796abd9725b94bf7a8a02c066544ba867a5ac31c475f33",
+   "sha256_after": "c46b60018be70e750c5e8a05ba3e571902f3abb3f7ecfd31558845d9f5231772",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src3_2_s17/weights/last.pt",
+   "sha256_before": "9e7cc86d97ef3841ec5212655f9fa5f968b469e1ca81d72a9031041f2eeec96f",
+   "sha256_after": "bde1d9093849e74edf841624300940717e6725af74bd3a64666388013b64ef08",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src3_2_s29/weights/last.pt",
+   "sha256_before": "9d0983828a336a365d78a68996e9d47ae431bb296f58f45a8f3d33c0f3e16bce",
+   "sha256_after": "6b5a6196f9286354d687c83344fd7d15822e087ecb68bcab7268ae34ca4c503c",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  },
+  {
+   "path": "outputs/controls/v3only/retrain/dfl_src3_2_s43/weights/last.pt",
+   "sha256_before": "8c1c047f0ab849cdeaaa97b56edb533d0b56d2bf165fe5f8946777291ee4e760",
+   "sha256_after": "3ad14daf953ef1243d36998799a9ad82cbbad08736979c42bcc6e2153febda53",
+   "fields_scrubbed": [
+    "train_args.model",
+    "train_args.data",
+    "train_args.project",
+    "model.args.model",
+    "model.args.data",
+    "model.args.project",
+    "model.args.save_dir",
+    "model.yaml.yaml_file",
+    "model.pt_path"
+   ],
+   "tensors_identical": true,
+   "home_path_bytes_remaining": false
+  }
+ ],
+ "signatures": {
+  "old_signature": "63f7be983b9666d98ea104a05740d2bc9f3e0df85c0ded3f1060b4d68ffb4270",
+  "new_signature": "c5286ecfe9b6ebf068bf37b066e7574dbdc3a04b9259c3727d9c51e007bd6235",
+  "test_prediction_signature_fields": 80
+ },
+ "re_signed": [
+  "outputs/followup/deployment/CONFIG.json",
+  "outputs/followup/deployment/CALIBRATION.json (signature field only)",
+  "outputs/followup/deployment/TEST_PREDICTIONS.json (signature field only)",
+  "outputs/calibration/crc_dfl_src12.json",
+  "outputs/calibration/crc_dfl_src3_2.json (checkpoint hash + compatibility only)",
+  "weights/MANIFEST.json"
+ ],
+ "unchanged_records": "research locks and reproduction records keep the original (pre-export) checkpoint hashes; map them with this file",
+ "decision_values_changed": false
+}

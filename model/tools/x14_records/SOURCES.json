@@ -1,0 +1,118 @@
+{
+ "note": "X14 회귀 검증(stage B)이 읽는 연구 저장소 기록의 사본. 원본 경로와 SHA256을 함께 남긴다.",
+ "files": {
+  "X14_ANALYSIS.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/X14_ANALYSIS.json",
+   "sha256": "00faf8dd046af6cf571370f4cc29a196bb2b9b7188e29f3c7d22c62501380d04"
+  },
+  "OUTER_INNER_SPLITS_V2.json": {
+   "source": "실험설계_XGD_20260930/phase_g/OUTER_INNER_SPLITS_V2.json",
+   "sha256": "3541c017bb2c3d4a35bcb1f7f2c3300b8223b5318889825b6a36462d8ba76f78"
+  },
+  "pred/DFL-B_dfl_orig.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-B_dfl_orig.json",
+   "sha256": "c2893a41df78d841ce14f17d93c6b14fed01a28bd8d5225303ef04d135e6b48c"
+  },
+  "pred/DFL-B_dfl_orig_s29.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-B_dfl_orig_s29.json",
+   "sha256": "55e6b96157b6109b569c615beac2e9692593c2df7d9be35ce91dc420976abff1"
+  },
+  "pred/DFL-B_dfl_orig_s43.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-B_dfl_orig_s43.json",
+   "sha256": "a136ae5d08210bdb00dc577fc88f05f0ff59bf79543054ac16b0eadd34b7284f"
+  },
+  "pred/DFL-A_dfl_orig.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-A_dfl_orig.json",
+   "sha256": "55b885fad71bf4652d0d280af026098db9c1d4a664928aa664f9b1fe20372831"
+  },
+  "pred/DFL-A_dfl_orig_s29.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-A_dfl_orig_s29.json",
+   "sha256": "070a31cba31930a3a115c70bb722d9e611f2ac3a2a1bce67e87d2efb6f72871f"
+  },
+  "pred/DFL-A_dfl_orig_s43.json": {
+   "source": "실험설계_XGD_20260930/phase_g/INTEGRATED_STRESS/pred/DFL-A_dfl_orig_s43.json",
+   "sha256": "34cfaba66c01757ce02657f5595b0dd8b454e6d58ee085493ede4990e2c40c14"
+  },
+  "x1/dfl_orig.json": {
+   "source": "실험설계_XGD_20260930/phase_g/XGD/x1/dfl_orig.json",
+   "sha256": "b0647c8d79bb0e86fd2de80f41fe24876413e9bde729597563d9f0ba6f0de050"
+  },
+  "x1/dfl_orig_s29.json": {
+   "source": "실험설계_XGD_20260930/phase_g/XGD/x1/dfl_orig_s29.json",
+   "sha256": "b59c1d74aa17c9ffd005034f813bef3823f30f093bc391b85769ffb0cb0ef828"
+  },
+  "x1/dfl_orig_s43.json": {
+   "source": "실험설계_XGD_20260930/phase_g/XGD/x1/dfl_orig_s43.json",
+   "sha256": "faa1327bbd0e14f3ae385d31f391f23a494f07051f6d8fd6f429ec05a11d76c4"
+  }
+ },
+ "extracted": {
+  "TRUTH_baseline_targets.json": {
+   "source": "실험설계_XGD_20260930/phase_g/H0/TRUTH.json",
+   "sha256": "f2d38072967ddccf5c36364cf3745a090338be3875146f6a800ac291c312381f"
+  },
+  "META_targets.json": {
+   "source": "phase_g_provider_gt500/METADATA.json",
+   "sha256": "d4f0216a895dfa6ea8e51ab4b7ea7d3ebb0fd10f68411a4a7dc7184f36e3b9dc"
+  },
+  "provider_labels/": {
+   "source": "phase_g_provider_gt500/labels (provider TXT bytes, label_sha256 checked)",
+   "files": 324
+  }
+ },
+ "code": {
+  "4번 분석 모델/src/metrics.py": {
+   "sha256": "fd2d87b563eac89af823c646c3f8330446e61b178de5046c2f7b9b849d4f5139",
+   "functions": {
+    "partial_froc_auc": "17a29efc6226a574d03873d25330d73fbb29770822505eff32ae0dadb719eeda"
+   },
+   "constants": []
+  },
+  "4번 분석 모델/src/validation/evaluate.py": {
+   "sha256": "3ea1be1bae639f772de6fc857226068d583be9a02e4636bc93a9f119eb1ea799",
+   "functions": {
+    "_blocks": "3c6215a5640b6b1eb438a5a5a5e12db2d648d9c79e5b12585957e5cb1c8a25f1",
+    "froc_rows": "5db983aae6599bc7a30eeff8fd931f5eff4671a3e99ddd94cd3c49e596cb7753",
+    "pair_errors": "4f9ce15f8a9a614afcda212fca739b39f2f18f44bbfc03b9ba445ccba5b1cc48"
+   },
+   "constants": []
+  },
+  "analysis/phase_g_h0_audit.py": {
+   "sha256": "62c0368c66bbbf0c8d9e4bb7abc1d53efa8e2f7b6996f9d5a9209cc273c520e5",
+   "functions": {
+    "image_counts": "07da3540f55128e98296f7bbb139d0aa4e286b66b780338ce03fb4b1954ead95"
+   },
+   "constants": [
+    "SITE_R, MATCH_R, THR = 8.0, 8.0, .25"
+   ]
+  },
+  "analysis/assurance_pipeline_20261004.py": {
+   "sha256": "8d8e71f856208b69a05eabd6ebc17095cca3ad43d4ccbdc4584c3e10c5516c2d",
+   "functions": {
+    "per_image": "525bf3ad090e460bb860e0d086244da8b564f053b16f6104f0540d7fedad3d47",
+    "crc_threshold": "97bf01451359a1fbcd7fc605862aa2ddfaae6cf86330f4d6df7d1d373ce991e8",
+    "ltt_threshold": "08f582ad56a814bfe5a2b00a7f26c86687789ced067baef598fe6d22eb6cff76",
+    "evaluate_threshold": "224ace0deee7d8e7953a7f62b7d7077e8e69035ca72856c0156818597313e300",
+    "crc_ltt": "d0ff514b076c8f7047f368489c0c209ced351d22a66783c385a97b0496b014c4",
+    "qualification": "dda717c84e417848ed3600ca6b3637568b1de13a9de02104fd3b8161880ce64f"
+   },
+   "constants": [
+    "COVERAGE = [round(x, 2) for x in np.arange(.1, 1.01, .1)]",
+    "ALPHAS, DELTA, SPLITS, RNG = [.05, .10], .10, 200, 20261004"
+   ]
+  },
+  "analysis/phase_g_evaluate.py": {
+   "sha256": "2a15a977aea3e0e07e223ae55cfe52450c79e6316e1b75ab5d0098b9b94e0c82",
+   "functions": {
+    "e0": "a858a2914d2ebda274ef6c977b3205f4dfa9b1daedbd251bfb9348f5c0d509ed",
+    "score": "41c47c841cad1960b26190f02534ce2a1defc5a8cf0649c822fab2899c50ccdd"
+   },
+   "constants": []
+  },
+  "tools/x14_sealed.py": {
+   "sha256": "f6697dd53c5c582fc2b4ffdae3e03dff07a59f6f362f11da18dd7bcb4dfc15cd",
+   "verbatim_check": "PASS (ast source segments equal for 13 functions; re-checked 2026-10-05 after the archive move, comment lines only changed)"
+  }
+ },
+ "path_note": "2026-10-05 프로젝트 정리: '4번 분석 모델/' 은 '00_과거버전_보관/4번 분석 모델/' 로 옮겼다(내용 변경 없음). 위 source 경로는 복사 당시 경로다."
+}

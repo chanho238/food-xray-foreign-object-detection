@@ -1,0 +1,25 @@
+{
+ "time": "2026-10-06T11:39:07.755867+09:00",
+ "amendment": "RESUME_AMENDMENT_02 (implementation fix after a stop; selection, validations and rules already written are not recomputed or changed)",
+ "stopped_at": "2026-10-06T08:34:49+09:00 complete.main(): task DFL_distribution_diagnostic -> RuntimeError: Input type (torch.cuda.FloatTensor) and weight type (torch.FloatTensor) should be the same",
+ "cause": "distribution_probe.py decoded captured head outputs with the head module of the CPU-resident YOLO object; Ultralytics predicts with a device copy (the hook fires on the copy), so CUDA tensors met CPU weights",
+ "fix": "experiments/followup/distribution_probe_resume.py captures the executing head module in the hook and decodes with it; otherwise the registered diagnostic logic. The diagnostic feeds no operating decision.",
+ "continuation": "experiments/followup/complete_resume.py: verify lock -> check FINAL_SELECTION.json completeness -> corrected diagnostic -> registered complete.py functions unchanged (calibrate, post_selection_tests, completed_contract, resolution_test, fresh_reproduce, predict_final, report.main) -> FOLLOWUP_COMPLETED.json",
+ "already_written_before_stop": [
+  "outputs/followup/SELECTION_LOCK.json",
+  "outputs/followup/SELECTED_VALIDATION_*.json",
+  "outputs/followup/FINAL_SELECTION.json",
+  "outputs/followup/SYNTHESIS_GEOMETRY_PHOTOMETRY_AUDIT.json",
+  "outputs/followup/LTT_PROCEDURE_DIAGNOSTICS.json"
+ ],
+ "hashes": {
+  "outputs/followup/FINAL_SELECTION.json": "dc9fe95ed35eaf844476fb1ed612458b7c6e43504d0a8ad7983e0ec5e78f66c6",
+  "outputs/followup/ANALYSIS_EXECUTION_LOCK.json": "63b2ffacdd62096bb8aac2097c06e4d8168b589315b88a499b6c2e488ddb6c28",
+  "experiments/followup/distribution_probe.py": "3e8bddef69c6222258ec2ef379f1c119b7dfa8c9f3c5f0e4c0cc4bcb77401013",
+  "experiments/followup/distribution_probe_resume.py": "06245a39764798a7c6a09c18182cd91a208aeb79ce4ea4af15ed175b32093a6c",
+  "experiments/followup/complete.py": "7c2a019a13bf0f6672397e2be0057520373cc2d6d55717988d77ca07e0886937",
+  "experiments/followup/complete_resume.py": "edd174eba061394f744b7437699eee4c9a79c3b291c7b138f691cb60cf4c3c3d"
+ },
+ "machine_sleep_note": "after the 08:34 failure the status-bound keep-awake released and the PC slept until ~11:37; no job ran in between",
+ "evaluation79_GT_reads": 0
+}
