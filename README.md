@@ -106,4 +106,4 @@ python run_all.py full
 
 ### 데이터와 라이선스
 
-KAMP 원본 영상·정답 라벨, 원본에서 직접 가공한 영상·좌표 기록, 학습된 가중치는 재배포 권리가 확인되지 않아 제외했습니다. 대회 양식과 과제 문서도 포함하지 않았습니다. 저장소의 그림은 원본 영상이 없는 분석 도표입니다. 코드는 Ultralytics를 사용하며 [AGPL-3.0](LICENSE)을 따릅니다.
+KAMP 원본 영상·정답 라벨, 원본에서 직접 가공한 영상·좌표 기록, 학습된 가중치는 재배포 권리가 확인되지 않아 제외했습니다. 대회 양식과 과제 문서도 포함하지 않았습니다. 저장소의 그림은 원본 영상이 없는 분석 도표입니다. 코드는 Ultralytics를 사용하며 [AGPL-3.0](https://github.com/chanho238/food-xray-foreign-object-detection/blob/000a8803b8d6dadb5e7288e721bdbeb5fabcb162/LICENSE)을 따릅니다.
